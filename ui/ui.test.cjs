@@ -1,7 +1,7 @@
 "use strict";
 const test=require("node:test");
 const assert=require("node:assert/strict");
-const { validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText,evidenceLabel,compareSummary }=require("./app.js");
+const { validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText,evidenceLabel,compareSummary,checkFeedback }=require("./app.js");
 
 test("across and down coordinates convert 1-based positions correctly",()=>{
   assert.deepEqual(wordCells({direction:"across",row:2,col:3,answer:"CAT"}),["1,2","1,3","1,4"]);
@@ -56,4 +56,10 @@ test("evidence labels never claim unrecorded full body access",()=>{
 test("paired baseline summary reports a regression and missed target honestly",()=>{
  const s=compareSummary({summary:{baseline:{mean_distance_to_target_band:1,within_5_6:5,total_persona_plays:9},final:{mean_distance_to_target_band:2,within_5_6:3,total_persona_plays:9}}});
  assert.equal(s.status,"Regressed");assert.equal(s.fullyMet,false);assert.equal(s.finalText,"3/9");
+});
+
+test("check feedback uses accurate singular/plural and completion messages",()=>{
+  assert.equal(checkFeedback(0,1,26),"0 correct of 26 cells. 1 filled cell needs another look.");
+  assert.equal(checkFeedback(2,2,26),"2 correct of 26 cells. 0 filled cells need another look.");
+  assert.equal(checkFeedback(26,26,26),"All cells correct. Puzzle complete!");
 });

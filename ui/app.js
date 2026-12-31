@@ -43,6 +43,11 @@ function evidenceLabel(log,date,persona) {
   if (stats.total===0) return persona.coverage+" (no own-topic articles) · headlines only for other topics";
   return persona.coverage+" ("+stats.full+"/"+stats.total+" full bodies) · headlines only for other topics";
 }
+function checkFeedback(solved,filled,total) {
+  if(solved===total) return "All cells correct. Puzzle complete!";
+  const incorrect=filled-solved;
+  return solved+" correct of "+total+" cells. "+incorrect+(incorrect===1?" filled cell needs":" filled cells need")+" another look.";
+}
 function compareSummary(log) {
   const a=log?.summary?.baseline, b=log?.summary?.final;
   if (!a || !b || !Number.isFinite(a.mean_distance_to_target_band) || !Number.isFinite(b.mean_distance_to_target_band) || !Number.isInteger(a.within_5_6) || !Number.isInteger(b.within_5_6) || !Number.isInteger(b.total_persona_plays) || !Number.isInteger(a.total_persona_plays)) return null;
@@ -55,7 +60,7 @@ function formatChange(value) {
   if (typeof value === "object") return Object.entries(value).map(([k,v])=>k.replaceAll("_"," ")+": "+(typeof v==="object" ? JSON.stringify(v) : String(v))).join(" · ");
   return String(value);
 }
-if (typeof module !== "undefined" && module.exports) module.exports={validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText,evidenceLabel,compareSummary};
+if (typeof module !== "undefined" && module.exports) module.exports={validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText,evidenceLabel,compareSummary,checkFeedback};
 
 if (typeof document !== "undefined") (() => {
   const $ = id => document.getElementById(id);
@@ -262,7 +267,7 @@ if (typeof document !== "undefined") (() => {
     if(!state.puzzle||state.revealed)return;
     let solved=0,filled=0;
     for(const [k,input] of state.inputs){const [r,c]=k.split(",").map(Number),correct=input.value===state.puzzle.grid[r][c];input.parentElement.classList.toggle("correct",correct);input.parentElement.classList.toggle("incorrect",!!input.value&&!correct);if(input.value)filled++;if(correct)solved++;}
-    setMessage(solved===state.inputs.size?"All cells correct. Puzzle complete!":solved+" correct of "+state.inputs.size+" cells. "+(filled-solved)+" filled cells need another look.");
+    setMessage(checkFeedback(solved,filled,state.inputs.size));
   });
   $("reveal").addEventListener("click",()=>{
     if(!state.puzzle)return;

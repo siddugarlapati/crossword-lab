@@ -79,3 +79,7 @@ python /path/to/check_puzzle.py outputs/final-1.json outputs/final-2.json output
 ```
 
 The offline snapshot contains the actual headlines and full textual releases from **Press Information Bureau (PIB), Government of India** under its [published reuse policy](https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=542&reg=22). See [data provenance, license and reproduction steps](data/SOURCE_LICENSE.md). The engine validates the date and SHA-256 for each body and fails before training if a required own-topic body is missing. Players receive the full body only for their own topic, and the exact headline for all others. The corpus is India-centric; entertainment includes film, performing arts and entertainment-media reporting. It is not a broad human difficulty benchmark. AI assistance was used in implementation and research, as permitted by the assignment; the comparison reports observed results rather than target-fitted scores.
+
+## Live quality assurance
+
+[Ten interactive browser playthroughs](qa/LIVE_PLAYTHROUGHS.md) passed on the published site. They verify gameplay, not the automated persona difficulty benchmark.
