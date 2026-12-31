@@ -2,126 +2,126 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-28",
   "grid": [
-    "###CHIP##",
-    "###U#####",
-    "#P#B#KING",
-    "SUHANA###",
-    "#N###U###",
-    "#E#OIL###",
-    "####Y####",
-    "####E####",
-    "####R####"
+    "######T##",
+    "E##W##R##",
+    "ZONE##A##",
+    "C##S##D##",
+    "C##TIME##",
+    "#####O#F#",
+    "#####D#O#",
+    "####BILL#",
+    "#######K#"
   ],
   "words": [
-    {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 4,
-      "answer": "CHIP",
-      "clue": "Semiconductor used in computation (Global stocks fall and dollar gains amid Cuba tensions)",
-      "topic": "current_affairs",
-      "source": {
-        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-        "published_date": "2026-12-28"
-      }
-    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "CUBA",
-      "clue": "Caribbean country just south of Florida (Global stocks fall and dollar gains amid ___ tensions)",
+      "col": 7,
+      "answer": "TRADE",
+      "clue": "time-bound proof-of-use requirements to curb ___ mark squatting. 3. (Government introduces ___ Marks (Amendment) Bill, 2026 to strengthen …)",
       "topic": "current_affairs",
       "source": {
-        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+        "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356087",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 2,
-      "answer": "PUNE",
-      "clue": "Maharashtra city hosting ITF W35 (India's T20I victory, Punjab hockey triumph and other sporting results)",
-      "topic": "sports",
-      "source": {
-        "title": "Trending Sports News – 28 December 2026",
-        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 6,
-      "answer": "KING",
-      "clue": "Action film named for a monarch (___ faces the upcoming Jumanji box-office contest)",
+      "row": 2,
+      "col": 1,
+      "answer": "EZCC",
+      "clue": "set up Eastern Zonal Cultural Centre (___) at Kolkata (West Bengal) to promote",
       "topic": "entertainment",
       "source": {
-        "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race",
-        "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+        "title": "PROMOTION OF FOLK TRADITIONAL ACTIVITIES",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356051&lang=2&reg=48",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "KAUL",
-      "clue": "Kshitij Naveed ___ won by a shot (India's T20I victory, Punjab hockey triumph and other sporting results)",
-      "topic": "sports",
+      "row": 2,
+      "col": 4,
+      "answer": "WEST",
+      "clue": "Zonal Cultural Centre (EZCC) at Kolkata (___ Bengal) to promote, protect & amp; preserve (PROMOTION OF FOLK TRADITIONAL ACTIVITIES)",
+      "topic": "entertainment",
       "source": {
-        "title": "Trending Sports News – 28 December 2026",
-        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
+        "title": "PROMOTION OF FOLK TRADITIONAL ACTIVITIES",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356051&lang=2&reg=48",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 4,
+      "row": 3,
       "col": 1,
-      "answer": "SUHANA",
-      "clue": "Shah Rukh's daughter, in the film (King faces the upcoming Jumanji box-office contest)",
-      "topic": "entertainment",
+      "answer": "ZONE",
+      "clue": "Around 3,200 Visitors Engage with Fit India Experience ___ at Kankaria Carnival 2026",
+      "topic": "sports",
       "source": {
-        "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race",
-        "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+        "title": "Around 3,200 Visitors Engage with Fit India Experience Zone at Kankaria Carnival 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355785&lang=2&reg=48",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 6,
+      "row": 5,
       "col": 4,
-      "answer": "OIL",
-      "clue": "Crude petroleum traded by the barrel (Global stocks fall and dollar gains amid Cuba tensions)",
+      "answer": "TIME",
+      "clue": "expected to reduce pendency and the ___ taken for registration, give legal certainty (Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem)",
       "topic": "current_affairs",
       "source": {
-        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+        "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356087",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "IYER",
-      "clue": "Shreyas ___ scored a half-century (India's T20I victory, Punjab hockey triumph and other sporting results)",
+      "row": 5,
+      "col": 6,
+      "answer": "MODI",
+      "clue": "Launched by Prime Minister Shri Narendra ___ on 29 August 2019, on National (Around 3,200 Visitors Engage with Fit India Experience Zone at Kankaria Carnival 2026)",
       "topic": "sports",
       "source": {
-        "title": "Trending Sports News – 28 December 2026",
-        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
+        "title": "Around 3,200 Visitors Engage with Fit India Experience Zone at Kankaria Carnival 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355785&lang=2&reg=48",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "FOLK",
+      "clue": "PROMOTION OF ___ TRADITIONAL ACTIVITIES",
+      "topic": "entertainment",
+      "source": {
+        "title": "PROMOTION OF FOLK TRADITIONAL ACTIVITIES",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356051&lang=2&reg=48",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "BILL",
+      "clue": "Government introduces Trade Marks (Amendment) ___, 2026 to strengthen India’s brand protection ecosystem",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government introduces Trade Marks (Amendment) Bill, 2026 to strengthen India’s brand protection ecosystem",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356087",
         "published_date": "2026-12-28"
       }
     }
@@ -131,101 +131,109 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "KAUL"
+          "word": "4A",
+          "guess": "ZONE"
         },
         {
-          "word": "1D",
-          "guess": "CUBA"
+          "word": "7D",
+          "guess": "FOLK"
+        },
+        {
+          "word": "8A",
+          "guess": "BILL"
         },
         {
           "word": "6D",
-          "guess": "TEAM"
+          "guess": "MODI"
         },
         {
-          "word": "3A",
-          "guess": "KING"
+          "word": "1D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "3D",
+          "guess": "YEAR"
         },
         {
           "word": "2D",
-          "guess": "OPEN"
+          "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "SAHAJA"
-        },
-        {
-          "word": "1A",
+          "word": "5A",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 3
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CUBA"
-        },
-        {
-          "word": "3A",
-          "guess": "KING"
+          "word": "2D",
+          "guess": "EZCC"
         },
         {
           "word": "4A",
-          "guess": "SUHANA"
+          "guess": "ZONE"
         },
         {
-          "word": "2D",
-          "guess": "CUBA"
+          "word": "7D",
+          "guess": "FOLK"
         },
         {
-          "word": "6D",
-          "guess": "KING"
-        },
-        {
-          "word": "1A",
-          "guess": ""
+          "word": "8A",
+          "guess": "BILL"
         },
         {
           "word": "3D",
+          "guess": "WEST"
+        },
+        {
+          "word": "1D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "6D",
+          "guess": "BAPI"
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "KING"
+          "word": "4A",
+          "guess": "ZONE"
         },
         {
-          "word": "1D",
-          "guess": "CUBA"
+          "word": "7D",
+          "guess": "FOLK"
         },
         {
-          "word": "1A",
-          "guess": "CHIP"
+          "word": "8A",
+          "guess": "BILL"
         },
         {
           "word": "5A",
-          "guess": "OIL"
+          "guess": "TIME"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "1D",
+          "guess": "TRADE"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "BEST"
         },
         {
-          "word": "4A",
+          "word": "2D",
           "guess": ""
         },
         {
@@ -234,7 +242,7 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     }
   ]
 }

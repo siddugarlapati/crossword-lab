@@ -1,6 +1,183 @@
 {
-  "schema_version": 1,
-  "dataset_sha256": "1f2ad1486295a5644ac6ae859cee4282532186a5cccfdc31b14ecd5820944ea7",
+  "schema_version": 2,
+  "evidence": {
+    "days": [
+      {
+        "news_date": "2026-12-22",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-23",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-24",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-26",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-27",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-28",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-29",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      },
+      {
+        "news_date": "2026-12-30",
+        "topics": {
+          "sports": {
+            "total": 1,
+            "full": 1
+          },
+          "entertainment": {
+            "total": 1,
+            "full": 1
+          },
+          "current_affairs": {
+            "total": 1,
+            "full": 1
+          },
+          "other": {
+            "total": 0,
+            "full": 0
+          }
+        }
+      }
+    ],
+    "own_topic_articles": 24,
+    "full_bodies": 24,
+    "summary_only": 0,
+    "complete": true,
+    "missing": []
+  },
+  "dataset_sha256": "1342abd9d457c1b8d795b5e938f5fa434d762bb0d843f3cd5a0d53d02fcd2ab3",
   "submission_date": "2026-12-31",
   "seed": 2026,
   "initial_policy": {
@@ -15,26 +192,28 @@
       "entertainment": 1.0,
       "current_affairs": 1.0,
       "other": 1.0
-    }
+    },
+    "headline_target": 3.5
   },
   "frozen_policy": {
     "clarity": {
-      "sports": 0.8569,
-      "entertainment": 0.9458,
-      "current_affairs": 0.9013,
-      "other": 0.9194
+      "sports": 0.5669,
+      "entertainment": 0.5475,
+      "current_affairs": 0.6559,
+      "other": 0.5905
     },
     "topic_weights": {
-      "sports": 1.5687,
-      "entertainment": 1.3939,
-      "current_affairs": 1.5687,
+      "sports": 1.0438,
+      "entertainment": 1.1312,
+      "current_affairs": 0.9563,
       "other": 1.0
-    }
+    },
+    "headline_target": 3.95
   },
   "training_dates": [
+    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27"
   ],
@@ -46,19 +225,19 @@
   "rounds": [
     {
       "puzzle_id": "train-1",
-      "news_date": "2026-12-23",
+      "news_date": "2026-12-22",
       "scores": {
-        "sports_fan": 5,
-        "entertainment_fan": 6,
+        "sports_fan": 6,
+        "entertainment_fan": 5,
         "current_affairs_fan": 5
       },
       "loss": 0.0,
       "layout": {
-        "explored": 3147,
+        "explored": 10653,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18,
+      "candidate_count": 51,
       "round": 1,
       "before": {
         "clarity": {
@@ -72,189 +251,204 @@
           "entertainment": 1.0,
           "current_affairs": 1.0,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.5
       },
       "after": {
         "clarity": {
-          "sports": 0.5455,
-          "entertainment": 0.5899,
-          "current_affairs": 0.5677,
+          "sports": 0.5899,
+          "entertainment": 0.5677,
+          "current_affairs": 0.5455,
           "other": 0.5635
         },
         "topic_weights": {
-          "sports": 1.0437,
-          "entertainment": 0.9563,
+          "sports": 0.9563,
+          "entertainment": 1.0437,
           "current_affairs": 1.0437,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.65
       },
       "changes": [
-        "sports clue context 0.55 → 0.55 (observed correct 7/9)",
-        "entertainment clue context 0.55 → 0.59 (observed correct 5/9)",
-        "current_affairs clue context 0.55 → 0.57 (observed correct 4/6)",
+        "headline-accessible entries target 3.50 → 3.65 (observed mean 5.33/8)",
+        "sports clue context 0.55 → 0.59 (observed correct 5/9)",
+        "entertainment clue context 0.55 → 0.57 (observed correct 4/6)",
+        "current_affairs clue context 0.55 → 0.55 (observed correct 7/9)",
         "other clue context 0.55 → 0.56 (observed correct 0/0)",
-        "sports selection weight 1.00 → 1.04 (sports_fan: 5/8)",
-        "entertainment selection weight 1.00 → 0.96 (entertainment_fan: 6/8)",
+        "sports selection weight 1.00 → 0.96 (sports_fan: 6/8)",
+        "entertainment selection weight 1.00 → 1.04 (entertainment_fan: 5/8)",
         "current_affairs selection weight 1.00 → 1.04 (current_affairs_fan: 5/8)"
       ]
     },
     {
       "puzzle_id": "train-2",
-      "news_date": "2026-12-24",
+      "news_date": "2026-12-23",
       "scores": {
-        "sports_fan": 3,
-        "entertainment_fan": 3,
-        "current_affairs_fan": 1
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
       },
-      "loss": 2.6667,
+      "loss": 0.0,
       "layout": {
-        "explored": 3377,
+        "explored": 9551,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18,
+      "candidate_count": 49,
       "round": 2,
       "before": {
         "clarity": {
-          "sports": 0.5455,
-          "entertainment": 0.5899,
-          "current_affairs": 0.5677,
+          "sports": 0.5899,
+          "entertainment": 0.5677,
+          "current_affairs": 0.5455,
           "other": 0.5635
         },
         "topic_weights": {
-          "sports": 1.0437,
-          "entertainment": 0.9563,
+          "sports": 0.9563,
+          "entertainment": 1.0437,
           "current_affairs": 1.0437,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.65
       },
       "after": {
         "clarity": {
-          "sports": 0.8736,
-          "entertainment": 0.918,
-          "current_affairs": 0.8958,
-          "other": 0.8208
+          "sports": 0.6076,
+          "entertainment": 0.5854,
+          "current_affairs": 0.5632,
+          "other": 0.577
         },
         "topic_weights": {
-          "sports": 1.2625,
-          "entertainment": 1.1751,
-          "current_affairs": 1.4375,
+          "sports": 0.9126,
+          "entertainment": 1.0875,
+          "current_affairs": 1.0875,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.8
       },
       "changes": [
-        "sports clue context 0.55 → 0.87 (observed correct 3/9)",
-        "entertainment clue context 0.59 → 0.92 (observed correct 2/6)",
-        "current_affairs clue context 0.57 → 0.90 (observed correct 2/6)",
-        "other clue context 0.56 → 0.82 (observed correct 0/0)",
-        "sports selection weight 1.04 → 1.26 (sports_fan: 3/8)",
-        "entertainment selection weight 0.96 → 1.18 (entertainment_fan: 3/8)",
-        "current_affairs selection weight 1.04 → 1.44 (current_affairs_fan: 1/8)"
+        "headline-accessible entries target 3.65 → 3.80 (observed mean 5.33/8)",
+        "sports clue context 0.59 → 0.61 (observed correct 8/12)",
+        "entertainment clue context 0.57 → 0.59 (observed correct 4/6)",
+        "current_affairs clue context 0.55 → 0.56 (observed correct 4/6)",
+        "other clue context 0.56 → 0.58 (observed correct 0/0)",
+        "sports selection weight 0.96 → 0.91 (sports_fan: 6/8)",
+        "entertainment selection weight 1.04 → 1.09 (entertainment_fan: 5/8)",
+        "current_affairs selection weight 1.04 → 1.09 (current_affairs_fan: 5/8)"
       ]
     },
     {
       "puzzle_id": "train-3",
-      "news_date": "2026-12-25",
+      "news_date": "2026-12-24",
       "scores": {
         "sports_fan": 4,
-        "entertainment_fan": 4,
-        "current_affairs_fan": 5
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
       },
       "loss": 0.6667,
       "layout": {
-        "explored": 2725,
+        "explored": 8985,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18,
+      "candidate_count": 50,
       "round": 3,
       "before": {
         "clarity": {
-          "sports": 0.8736,
-          "entertainment": 0.918,
-          "current_affairs": 0.8958,
-          "other": 0.8208
+          "sports": 0.6076,
+          "entertainment": 0.5854,
+          "current_affairs": 0.5632,
+          "other": 0.577
         },
         "topic_weights": {
-          "sports": 1.2625,
-          "entertainment": 1.1751,
-          "current_affairs": 1.4375,
+          "sports": 0.9126,
+          "entertainment": 1.0875,
+          "current_affairs": 1.0875,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.8
       },
       "after": {
         "clarity": {
-          "sports": 0.96,
-          "entertainment": 0.96,
-          "current_affairs": 0.96,
-          "other": 0.9156
+          "sports": 0.5586,
+          "entertainment": 0.5614,
+          "current_affairs": 0.6476,
+          "other": 0.5905
         },
         "topic_weights": {
-          "sports": 1.3937,
-          "entertainment": 1.3064,
-          "current_affairs": 1.4812,
+          "sports": 1.0438,
+          "entertainment": 1.1312,
+          "current_affairs": 0.9562,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.95
       },
       "changes": [
-        "sports clue context 0.87 → 0.96 (observed correct 4/9)",
-        "entertainment clue context 0.92 → 0.96 (observed correct 4/6)",
-        "current_affairs clue context 0.90 → 0.96 (observed correct 5/9)",
-        "other clue context 0.82 → 0.92 (observed correct 0/0)",
-        "sports selection weight 1.26 → 1.39 (sports_fan: 4/8)",
-        "entertainment selection weight 1.18 → 1.31 (entertainment_fan: 4/8)",
-        "current_affairs selection weight 1.44 → 1.48 (current_affairs_fan: 5/8)"
+        "headline-accessible entries target 3.80 → 3.95 (observed mean 5.33/8)",
+        "sports clue context 0.61 → 0.56 (observed correct 6/6)",
+        "entertainment clue context 0.59 → 0.56 (observed correct 7/8)",
+        "current_affairs clue context 0.56 → 0.65 (observed correct 3/9)",
+        "other clue context 0.58 → 0.59 (observed correct 0/0)",
+        "sports selection weight 0.91 → 1.04 (sports_fan: 4/8)",
+        "entertainment selection weight 1.09 → 1.13 (entertainment_fan: 5/8)",
+        "current_affairs selection weight 1.09 → 0.96 (current_affairs_fan: 7/8)"
       ]
     },
     {
       "puzzle_id": "train-4",
       "news_date": "2026-12-26",
       "scores": {
-        "sports_fan": 4,
-        "entertainment_fan": 3,
-        "current_affairs_fan": 4
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
       },
-      "loss": 1.3333,
+      "loss": 0.0,
       "layout": {
-        "explored": 7211,
+        "explored": 10024,
         "max_depth": 8,
-        "beam_width": 160
+        "beam_width": 48
       },
-      "candidate_count": 17,
+      "candidate_count": 49,
       "round": 4,
       "before": {
         "clarity": {
-          "sports": 0.96,
-          "entertainment": 0.96,
-          "current_affairs": 0.96,
-          "other": 0.9156
+          "sports": 0.5586,
+          "entertainment": 0.5614,
+          "current_affairs": 0.6476,
+          "other": 0.5905
         },
         "topic_weights": {
-          "sports": 1.3937,
-          "entertainment": 1.3064,
-          "current_affairs": 1.4812,
+          "sports": 1.0438,
+          "entertainment": 1.1312,
+          "current_affairs": 0.9562,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.95
       },
       "after": {
         "clarity": {
-          "sports": 0.96,
-          "entertainment": 0.96,
-          "current_affairs": 0.96,
-          "other": 0.96
+          "sports": 0.5492,
+          "entertainment": 0.5298,
+          "current_affairs": 0.6382,
+          "other": 0.577
         },
         "topic_weights": {
-          "sports": 1.525,
-          "entertainment": 1.5252,
-          "current_affairs": 1.6124,
+          "sports": 1.0001,
+          "entertainment": 1.0875,
+          "current_affairs": 1.0,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.8
       },
       "changes": [
-        "other clue context 0.92 → 0.96 (observed correct 0/0)",
-        "sports selection weight 1.39 → 1.52 (sports_fan: 4/8)",
-        "entertainment selection weight 1.31 → 1.53 (entertainment_fan: 3/8)",
-        "current_affairs selection weight 1.48 → 1.61 (current_affairs_fan: 4/8)"
+        "headline-accessible entries target 3.95 → 3.80 (observed mean 5.67/8)",
+        "sports clue context 0.56 → 0.55 (observed correct 6/9)",
+        "entertainment clue context 0.56 → 0.53 (observed correct 7/9)",
+        "current_affairs clue context 0.65 → 0.64 (observed correct 4/6)",
+        "other clue context 0.59 → 0.58 (observed correct 0/0)",
+        "sports selection weight 1.04 → 1.00 (sports_fan: 6/8)",
+        "entertainment selection weight 1.13 → 1.09 (entertainment_fan: 6/8)",
+        "current_affairs selection weight 0.96 → 1.00 (current_affairs_fan: 5/8)"
       ]
     },
     {
@@ -262,53 +456,56 @@
       "news_date": "2026-12-27",
       "scores": {
         "sports_fan": 5,
-        "entertainment_fan": 7,
+        "entertainment_fan": 5,
         "current_affairs_fan": 6
       },
-      "loss": 0.3333,
+      "loss": 0.0,
       "layout": {
-        "explored": 4358,
+        "explored": 11464,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18,
+      "candidate_count": 47,
       "round": 5,
       "before": {
         "clarity": {
-          "sports": 0.96,
-          "entertainment": 0.96,
-          "current_affairs": 0.96,
-          "other": 0.96
+          "sports": 0.5492,
+          "entertainment": 0.5298,
+          "current_affairs": 0.6382,
+          "other": 0.577
         },
         "topic_weights": {
-          "sports": 1.525,
-          "entertainment": 1.5252,
-          "current_affairs": 1.6124,
+          "sports": 1.0001,
+          "entertainment": 1.0875,
+          "current_affairs": 1.0,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.8
       },
       "after": {
         "clarity": {
-          "sports": 0.8569,
-          "entertainment": 0.9458,
-          "current_affairs": 0.9013,
-          "other": 0.9194
+          "sports": 0.5669,
+          "entertainment": 0.5475,
+          "current_affairs": 0.6559,
+          "other": 0.5905
         },
         "topic_weights": {
-          "sports": 1.5687,
-          "entertainment": 1.3939,
-          "current_affairs": 1.5687,
+          "sports": 1.0438,
+          "entertainment": 1.1312,
+          "current_affairs": 0.9563,
           "other": 1.0
-        }
+        },
+        "headline_target": 3.95
       },
       "changes": [
-        "sports clue context 0.96 → 0.86 (observed correct 6/6)",
-        "entertainment clue context 0.96 → 0.95 (observed correct 5/9)",
-        "current_affairs clue context 0.96 → 0.90 (observed correct 7/9)",
-        "other clue context 0.96 → 0.92 (observed correct 0/0)",
-        "sports selection weight 1.52 → 1.57 (sports_fan: 5/8)",
-        "entertainment selection weight 1.53 → 1.39 (entertainment_fan: 7/8)",
-        "current_affairs selection weight 1.61 → 1.57 (current_affairs_fan: 6/8)"
+        "headline-accessible entries target 3.80 → 3.95 (observed mean 5.33/8)",
+        "sports clue context 0.55 → 0.57 (observed correct 4/6)",
+        "entertainment clue context 0.53 → 0.55 (observed correct 4/6)",
+        "current_affairs clue context 0.64 → 0.66 (observed correct 8/12)",
+        "other clue context 0.58 → 0.59 (observed correct 0/0)",
+        "sports selection weight 1.00 → 1.04 (sports_fan: 5/8)",
+        "entertainment selection weight 1.09 → 1.13 (entertainment_fan: 5/8)",
+        "current_affairs selection weight 1.00 → 0.96 (current_affairs_fan: 6/8)"
       ]
     }
   ],
@@ -317,49 +514,49 @@
       "puzzle_id": "final-1",
       "news_date": "2026-12-28",
       "scores": {
-        "sports_fan": 3,
-        "entertainment_fan": 3,
-        "current_affairs_fan": 4
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
       },
-      "loss": 1.6667,
+      "loss": 0.0,
       "layout": {
-        "explored": 2731,
+        "explored": 9422,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 47
     },
     {
       "puzzle_id": "final-2",
       "news_date": "2026-12-29",
       "scores": {
         "sports_fan": 5,
-        "entertainment_fan": 2,
-        "current_affairs_fan": 5
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
       },
-      "loss": 1.0,
+      "loss": 0.0,
       "layout": {
-        "explored": 2766,
+        "explored": 11527,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 49
     },
     {
       "puzzle_id": "final-3",
       "news_date": "2026-12-30",
       "scores": {
-        "sports_fan": 2,
-        "entertainment_fan": 3,
-        "current_affairs_fan": 4
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
       },
-      "loss": 2.0,
+      "loss": 0.6667,
       "layout": {
-        "explored": 2745,
+        "explored": 10390,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 48
     }
   ],
   "paired_baseline": [
@@ -367,72 +564,72 @@
       "puzzle_id": "baseline-1",
       "news_date": "2026-12-28",
       "scores": {
-        "sports_fan": 1,
-        "entertainment_fan": 0,
-        "current_affairs_fan": 1
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 4
       },
-      "loss": 4.3333,
+      "loss": 0.3333,
       "layout": {
-        "explored": 2744,
+        "explored": 9966,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 47
     },
     {
       "puzzle_id": "baseline-2",
       "news_date": "2026-12-29",
       "scores": {
-        "sports_fan": 5,
-        "entertainment_fan": 2,
-        "current_affairs_fan": 4
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
       },
-      "loss": 1.3333,
+      "loss": 0.0,
       "layout": {
-        "explored": 2826,
+        "explored": 10718,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 49
     },
     {
       "puzzle_id": "baseline-3",
       "news_date": "2026-12-30",
       "scores": {
         "sports_fan": 4,
-        "entertainment_fan": 3,
-        "current_affairs_fan": 4
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
       },
-      "loss": 1.3333,
+      "loss": 0.6667,
       "layout": {
-        "explored": 2842,
+        "explored": 11061,
         "max_depth": 8,
         "beam_width": 48
       },
-      "candidate_count": 18
+      "candidate_count": 48
     }
   ],
   "summary": {
     "training": {
-      "mean_distance_to_target_band": 1.0,
-      "mean_absolute_distance_to_midpoint": 1.5,
-      "within_5_6": 6,
+      "mean_distance_to_target_band": 0.1333,
+      "mean_absolute_distance_to_midpoint": 0.6333,
+      "within_5_6": 13,
       "total_persona_plays": 15,
-      "mean_words_solved": 4.3333
+      "mean_words_solved": 5.4
     },
     "final": {
-      "mean_distance_to_target_band": 1.5556,
-      "mean_absolute_distance_to_midpoint": 2.0556,
-      "within_5_6": 2,
+      "mean_distance_to_target_band": 0.2222,
+      "mean_absolute_distance_to_midpoint": 0.7222,
+      "within_5_6": 7,
       "total_persona_plays": 9,
-      "mean_words_solved": 3.4444
+      "mean_words_solved": 5.3333
     },
     "baseline": {
-      "mean_distance_to_target_band": 2.3333,
-      "mean_absolute_distance_to_midpoint": 2.8333,
-      "within_5_6": 1,
+      "mean_distance_to_target_band": 0.3333,
+      "mean_absolute_distance_to_midpoint": 0.8333,
+      "within_5_6": 6,
       "total_persona_plays": 9,
-      "mean_words_solved": 2.6667
+      "mean_words_solved": 4.8889
     }
   }
 }

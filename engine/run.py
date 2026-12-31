@@ -9,6 +9,7 @@ from .grid import create_puzzle
 from .player import play_puzzle
 from .policy import CreatorPolicy
 from .validation import validate
+from .evidence import merge_bodies, load_body_map, evidence_report, require_full_evidence
 
 
 def grade(p):
@@ -50,8 +51,11 @@ def execute(day,policy,label,seed,beam_width):
                    "candidate_count":len(candidates)}
 
 
-def experiment(data,submission,seed=2026,beam_width=48):
+def experiment(data,submission,seed=2026,beam_width=48,require_full=False):
     train,held=choose_dates(data,submission)
+    evidence=evidence_report(train+held)
+    if require_full:
+        require_full_evidence(evidence)
     policy=CreatorPolicy()
     initial=policy.snapshot()
     artifacts={}; rounds=[]; holdout=[]
@@ -73,7 +77,7 @@ def experiment(data,submission,seed=2026,beam_width=48):
         _,row=execute(day,baseline,f"baseline-{n}",seed,beam_width)
         baseline_rows.append(row)
     assert initial==baseline.snapshot()
-    result={"schema_version":1,"dataset_sha256":hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False).encode("utf-8")).hexdigest(),"submission_date":submission.isoformat(),
+    result={"schema_version":2,"evidence":evidence,"dataset_sha256":hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False).encode("utf-8")).hexdigest(),"submission_date":submission.isoformat(),
             "seed":seed,"initial_policy":initial,"frozen_policy":frozen,
             "training_dates":[d["date"] for d in train],
             "heldout_dates":[d["date"] for d in held],"rounds":rounds,
@@ -92,6 +96,11 @@ def write_json(path,data):
 def main(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data",type=Path,default=Path("data/news.json"))
+    parser.add_argument("--body-map",type=Path,default=None,help="JSON map of verified full article bodies keyed by original URL")
+    evidence_mode=parser.add_mutually_exclusive_group()
+    evidence_mode.add_argument("--require-full-bodies",dest="require_full_bodies",action="store_true",help="Require full bodies for every selected own-topic article (default)")
+    evidence_mode.add_argument("--allow-summary-only",dest="require_full_bodies",action="store_false",help="Exploratory summary-only run (not compliant with full-evidence requirement)")
+    parser.set_defaults(require_full_bodies=True)
     parser.add_argument("--out",type=Path,default=Path("outputs"))
     parser.add_argument("--submission-date",type=date.fromisoformat,default=date(2026,12,31),
                         help="Final split must contain the prior calendar day (default 2026-12-31).")
@@ -103,7 +112,12 @@ def main(argv=None):
     data=json.loads(args.data.read_text(encoding="utf-8"))
     if not isinstance(data,list):
         parser.error("data must be an array of day records")
-    artifacts=experiment(data,args.submission_date,args.seed,args.beam_width)
+    body_map=args.body_map
+    if body_map is None and args.data==Path("data/news.json") and Path("data/pib_bodies.json").exists():
+        body_map=Path("data/pib_bodies.json")
+    if body_map:
+        data=merge_bodies(data,load_body_map(body_map))
+    artifacts=experiment(data,args.submission_date,args.seed,args.beam_width,require_full=args.require_full_bodies)
     args.out.mkdir(parents=True,exist_ok=True)
     for name,content in artifacts.items():
         write_json(args.out/name,content)

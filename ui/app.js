@@ -1,9 +1,9 @@
 "use strict";
 
 const PERSONAS = [
-  { key: "sports_fan", label: "Sports fan", className: "sports", limit: 3, coverage: "Full sports articles" },
-  { key: "entertainment_fan", label: "Entertainment fan", className: "entertainment", limit: 4, coverage: "Full entertainment articles" },
-  { key: "current_affairs_fan", label: "Current affairs fan", className: "current", limit: 6, coverage: "Full politics, business & tech articles" }
+  { key: "sports_fan", label: "Sports fan", className: "sports", limit: 3, topic: "sports", coverage: "Sports articles" },
+  { key: "entertainment_fan", label: "Entertainment fan", className: "entertainment", limit: 4, topic: "entertainment", coverage: "Entertainment articles" },
+  { key: "current_affairs_fan", label: "Current affairs fan", className: "current", limit: 6, topic: "current_affairs", coverage: "Politics, business & tech articles" }
 ];
 const key = (r,c) => r + "," + c;
 const cellKey = (word, offset) => key(word.row - 1 + (word.direction === "down" ? offset : 0), word.col - 1 + (word.direction === "across" ? offset : 0));
@@ -37,6 +37,17 @@ function scoreFor(entry,keyName) {
   const value = entry?.scores?.[keyName] ?? entry?.[keyName] ?? entry?.plays?.find(p=>p.persona===keyName)?.words_solved;
   return Number.isInteger(value) && value>=0 && value<=8 ? value : null;
 }
+function evidenceLabel(log,date,persona) {
+  const stats=log?.evidence?.days?.find(d=>d.news_date===date)?.topics?.[persona.topic];
+  if (!stats || !Number.isInteger(stats.total) || !Number.isInteger(stats.full)) return persona.coverage+" (body coverage not recorded) · headlines only for other topics";
+  if (stats.total===0) return persona.coverage+" (no own-topic articles) · headlines only for other topics";
+  return persona.coverage+" ("+stats.full+"/"+stats.total+" full bodies) · headlines only for other topics";
+}
+function compareSummary(log) {
+  const a=log?.summary?.baseline, b=log?.summary?.final;
+  if (!a || !b || !Number.isFinite(a.mean_distance_to_target_band) || !Number.isFinite(b.mean_distance_to_target_band) || !Number.isInteger(a.within_5_6) || !Number.isInteger(b.within_5_6) || !Number.isInteger(b.total_persona_plays) || !Number.isInteger(a.total_persona_plays)) return null;
+  return {baseline:a.mean_distance_to_target_band, final:b.mean_distance_to_target_band, baselineText:a.within_5_6+"/"+a.total_persona_plays, finalText:b.within_5_6+"/"+b.total_persona_plays, status:b.mean_distance_to_target_band<a.mean_distance_to_target_band?"Improved":b.mean_distance_to_target_band>a.mean_distance_to_target_band?"Regressed":"No change", fullyMet:b.within_5_6===b.total_persona_plays};
+}
 function formatChange(value) {
   if (value === undefined || value === null) return "Not recorded";
   if (typeof value === "string") return value;
@@ -44,7 +55,7 @@ function formatChange(value) {
   if (typeof value === "object") return Object.entries(value).map(([k,v])=>k.replaceAll("_"," ")+": "+(typeof v==="object" ? JSON.stringify(v) : String(v))).join(" · ");
   return String(value);
 }
-if (typeof module !== "undefined" && module.exports) module.exports={validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText};
+if (typeof module !== "undefined" && module.exports) module.exports={validatePuzzle,wordCells,safeURL,rating,scoreFor,formatChange,dateText,evidenceLabel,compareSummary};
 
 if (typeof document !== "undefined") (() => {
   const $ = id => document.getElementById(id);
@@ -183,7 +194,7 @@ if (typeof document !== "undefined") (() => {
       card.append(segments);
       const status=Number.isInteger(value)?rating(value):"No trace";
       card.append(el("span","persona-status"+(value>=5&&value<=6?" target":value>6?" over":""),status));
-      card.append(el("p","muted",p.coverage+" · "+p.limit+" consecutive misses to stop"+(play?" · "+(play.gave_up?"Gave up":"Finished"):"")));
+      card.append(el("p","muted",evidenceLabel(state.log,state.puzzle.news_date,p)+" · "+p.limit+" consecutive misses to stop"+(play?" · "+(play.gave_up?"Gave up":"Finished"):"")));
       container.append(card);
     }
   }
@@ -203,6 +214,15 @@ if (typeof document !== "undefined") (() => {
   }
   function renderTraining(){
     const chart=$("training-chart"),tableHost=$("training-table");chart.replaceChildren();tableHost.replaceChildren();
+    const summary=$("benchmark-summary");summary.replaceChildren();
+    const benchmark=compareSummary(state.log);
+    if(benchmark){
+      const box=el("div","benchmark-grid");
+      for(const [label,metric] of [["Initial target-band loss",benchmark.baseline.toFixed(2)],["Frozen target-band loss",benchmark.final.toFixed(2)],["Final plays in target",benchmark.finalText]]){
+        const tile=el("div","benchmark-tile");tile.append(el("span","muted",label),el("strong",null,metric));box.append(tile);
+      }
+      summary.append(box,el("p","muted",benchmark.status+" versus initial policy on the same dates. Target coverage: "+benchmark.baselineText+" at baseline → "+benchmark.finalText+" final. "+(benchmark.fullyMet?"Every final persona play reached 5–6.":"The target was not fully met.")+" Lower target-band loss is better."));
+    }
     const rounds=Array.isArray(state.log)?state.log:state.log?.rounds;
     if(!Array.isArray(rounds)||!rounds.length){$("training-note").textContent="No improvement log available. Run the engine to produce outputs/improvement_log.json.";return;}
     $("training-note").textContent="The shaded band marks the 5–6 word target. The table records the creator's actual policy adjustments.";

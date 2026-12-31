@@ -2,126 +2,126 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-30",
   "grid": [
-    "##I#PRAGG",
-    "##N###J##",
-    "##FOREIGN",
-    "##L###T#I",
-    "PRAKASH#F",
-    "##T#####T",
-    "##I#VIJAY",
-    "##O######",
-    "#ENGLAND#"
+    "###D#####",
+    "POLICY###",
+    "###G#####",
+    "N##ISRO##",
+    "G##T#A#F#",
+    "EXPAND#I#",
+    "S##L#I#V#",
+    "####ZONE#",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "INFLATION",
-      "clue": "General rise in goods and services prices (India's stocks are expected to start the New Year slowly)",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "DIGITAL",
+      "clue": "Government Makes 281 Akashvani Channels Available on NewsOnAir and WAVES OTT Apps to Expand ___ Access to Regional and Local Content",
+      "topic": "entertainment",
       "source": {
-        "title": "Indian stocks set for muted start to New Year as earnings take focus",
-        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "title": "Government Makes 281 Akashvani Channels Available on NewsOnAir and WAVES OTT Apps to Expand Digital Access to Regional and Local Content",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2357084",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "2A",
       "direction": "across",
-      "row": 1,
-      "col": 5,
-      "answer": "PRAGG",
-      "clue": "Short form of ___'s name (South Africa win, Everton hold Man City and Carlsen loses at chess)",
-      "topic": "sports",
+      "row": 2,
+      "col": 1,
+      "answer": "POLICY",
+      "clue": "Space is responsible for providing overall ___ direction and ensuring effective implementation of (There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh)",
+      "topic": "current_affairs",
       "source": {
-        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
-        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356949",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "AJITH",
-      "clue": "Tamil star ___ Kumar (___ Kumar's documentary trailer explores car racing)",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 1,
+      "answer": "NGES",
+      "clue": "are being transitioned to Non-Governmental Entities (___). IN-SPACe, as the single-window nodal agency",
+      "topic": "current_affairs",
       "source": {
-        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
-        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356949",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "4A",
       "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "FOREIGN",
-      "clue": "Investors from outside India (India's stocks are expected to start the New Year slowly)",
+      "row": 4,
+      "col": 4,
+      "answer": "ISRO",
+      "clue": "through the coordinated efforts of DOS, ___, IN-SPACe& NSIL. Among the launch vehicles (There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh)",
       "topic": "current_affairs",
       "source": {
-        "title": "Indian stocks set for muted start to New Year as earnings take focus",
-        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356949",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "NIFTY",
-      "clue": "Index operated by NSE, beginning with N (India's stocks are expected to start the New Year slowly)",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 6,
+      "answer": "RADIO",
+      "clue": "extending the digital reach of live ___ beyond their terrestrial coverage areas, thereby",
+      "topic": "entertainment",
       "source": {
-        "title": "Indian stocks set for muted start to New Year as earnings take focus",
-        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "title": "Government Makes 281 Akashvani Channels Available on NewsOnAir and WAVES OTT Apps to Expand Digital Access to Regional and Local Content",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2357084",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
+      "id": "6D",
+      "direction": "down",
       "row": 5,
-      "col": 1,
-      "answer": "PRAKASH",
-      "clue": "GV ___ Kumar composed music (Ajith Kumar's documentary trailer explores car racing)",
-      "topic": "entertainment",
+      "col": 8,
+      "answer": "FIVE",
+      "clue": "Sports Dr. Mansukh Mandaviya, the first ___ days show that public health and (… India Zone Across First ___ Days of Kankaria Carnival …)",
+      "topic": "sports",
       "source": {
-        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
-        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "title": "Over 13,000 Visitors Experience Fit India Zone Across First Five Days of Kankaria Carnival 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357021&lang=2&reg=48",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 5,
-      "answer": "VIJAY",
-      "clue": "Filmmaker directing Ajith's documentary (Ajith Kumar's documentary trailer explores car racing)",
+      "row": 6,
+      "col": 1,
+      "answer": "EXPAND",
+      "clue": "… WAVES OTT Apps to ___ Digital Access to Regional …",
       "topic": "entertainment",
       "source": {
-        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
-        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "title": "Government Makes 281 Akashvani Channels Available on NewsOnAir and WAVES OTT Apps to Expand Digital Access to Regional and Local Content",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2357084",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "ENGLAND",
-      "clue": "Team that won the opening Test (South Africa win, Everton hold Man City and Carlsen loses at chess)",
+      "row": 8,
+      "col": 5,
+      "answer": "ZONE",
+      "clue": "first time at the carnival, the ___ operates in two daily shifts—from (… Visitors Experience Fit India ___ Across First Five Days …)",
       "topic": "sports",
       "source": {
-        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
-        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "title": "Over 13,000 Visitors Experience Fit India Zone Across First Five Days of Kankaria Carnival 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357021&lang=2&reg=48",
         "published_date": "2026-12-30"
       }
     }
@@ -131,106 +131,114 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "6D",
+          "guess": "FIVE"
+        },
+        {
+          "word": "7A",
+          "guess": "EXPAND"
+        },
+        {
           "word": "8A",
-          "guess": "ENGLAND"
+          "guess": "ZONE"
         },
         {
           "word": "2A",
-          "guess": "INDIA"
+          "guess": "ACTIVE"
         },
         {
           "word": "3D",
-          "guess": "AJITH"
-        },
-        {
-          "word": "1D",
-          "guess": "DICKINSON"
+          "guess": ""
         },
         {
           "word": "4A",
-          "guess": "STADIUM"
-        },
-        {
-          "word": "5D",
-          "guess": "PRAGG"
+          "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 2
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "PRAKASH"
-        },
-        {
-          "word": "3D",
-          "guess": "AJITH"
-        },
-        {
-          "word": "7A",
-          "guess": "VIJAY"
-        },
-        {
-          "word": "4A",
-          "guess": "SHALINI"
+          "word": "1D",
+          "guess": "DIGITAL"
         },
         {
           "word": "5D",
-          "guess": "VIJAY"
+          "guess": "RADIO"
+        },
+        {
+          "word": "6D",
+          "guess": "FIVE"
+        },
+        {
+          "word": "7A",
+          "guess": "EXPAND"
+        },
+        {
+          "word": "8A",
+          "guess": "ZONE"
         },
         {
           "word": "2A",
-          "guess": "START"
+          "guess": "MOHITE"
         },
         {
-          "word": "1D",
+          "word": "3D",
+          "guess": "USER"
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "AJITH"
-        },
-        {
-          "word": "4A",
-          "guess": "FOREIGN"
-        },
-        {
-          "word": "5D",
-          "guess": "NIFTY"
-        },
-        {
           "word": "1D",
-          "guess": "INFLATION"
+          "guess": "DIGITAL"
+        },
+        {
+          "word": "3D",
+          "guess": "NGES"
+        },
+        {
+          "word": "6D",
+          "guess": "FIVE"
         },
         {
           "word": "7A",
-          "guess": "NIFTY"
-        },
-        {
-          "word": "2A",
-          "guess": "AWAIT"
-        },
-        {
-          "word": "6A",
-          "guess": ""
+          "guess": "EXPAND"
         },
         {
           "word": "8A",
+          "guess": "ZONE"
+        },
+        {
+          "word": "4A",
+          "guess": "ISRO"
+        },
+        {
+          "word": "2A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "5D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     }
   ]
 }

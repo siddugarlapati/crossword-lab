@@ -2,126 +2,126 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "######T##",
-    "######R##",
-    "R#####U##",
-    "O#BAVUMA#",
-    "O##S##P##",
-    "TECH#T###",
-    "###IDOL##",
-    "###S#W###",
-    "##CHINA##"
+    "#######C#",
+    "##M#F##A#",
+    "##O#R##S#",
+    "##D#EACH#",
+    "#FIDE#R##",
+    "#T####O##",
+    "#A####R##",
+    "#S##REEL#",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "TRUMP",
-      "clue": "Donald ___ commented on legislation (US equities decline amid concerns over AI trade and rising yields)",
-      "topic": "current_affairs",
+      "col": 8,
+      "answer": "CASH",
+      "clue": "top 10 winners will receive a ___ prize of ₹25,000 each, while (… Vlog/Reel Making Competition; 30 Participants to Receive ___ Awards)",
+      "topic": "entertainment",
       "source": {
-        "title": "Equities end lower as AI worries, rising yields stir caution",
-        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+        "title": "MoSPI Announces Winners of NHIS Vlog/Reel Making Competition; 30 Participants to Receive Cash Awards",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356369",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "ROOT",
-      "clue": "England captain Joe ___ (South Africa level Test series against England)",
-      "topic": "sports",
-      "source": {
-        "title": "Boxing Day Test: South Africa roar back with 191-run thrashing of England to level series 1-1",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/boxing-day-test-south-africa-roar-back-with-191-run-thrashing-of-england-to-level-series-1-1/articleshow/137142248.cms",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
+      "row": 2,
       "col": 3,
-      "answer": "BAVUMA",
-      "clue": "Temba ___ captained the Proteas (South Africa level Test series against England)",
+      "answer": "MODI",
+      "clue": "The Prime Minister, Shri Narendra ___ has congratulated Pranav V on winning (Prime Minister congratulates Pranav V on winning the FIDE World Rapid Championship)",
       "topic": "sports",
       "source": {
-        "title": "Boxing Day Test: South Africa roar back with 191-run thrashing of England to level series 1-1",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/boxing-day-test-south-africa-roar-back-with-191-run-thrashing-of-england-to-level-series-1-1/articleshow/137142248.cms",
+        "title": "Prime Minister congratulates Pranav V on winning the FIDE World Rapid Championship",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356385",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "4D",
+      "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "ASHISH",
-      "clue": "Singer ___ Kulkarni (Sayli Kamble Patil and ___ Kulkarni discuss their plans after winning Indian Idol Legends Return)",
-      "topic": "entertainment",
-      "source": {
-        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
-        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "TECH",
-      "clue": "Short form for ___ (US equities decline amid concerns over AI trade and rising yields)",
+      "row": 2,
+      "col": 5,
+      "answer": "FREE",
+      "clue": "___ Trade Agreements (FTAs) provide significant opportunities",
       "topic": "current_affairs",
       "source": {
-        "title": "Equities end lower as AI worries, rising yields stir caution",
-        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+        "title": "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356391",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "EACH",
+      "clue": "the approved Standard Operating Procedure (SoP). ___ entry was assessed against four prescribed",
+      "topic": "entertainment",
+      "source": {
+        "title": "MoSPI Announces Winners of NHIS Vlog/Reel Making Competition; 30 Participants to Receive Cash Awards",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356369",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CRORE",
+      "clue": "… Electronics Exports Surge to ₹4.24 Lakh ___ in 2025-26",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356391",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "FIDE",
+      "clue": "Prime Minister congratulates Pranav V on winning the ___ World Rapid Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Prime Minister congratulates Pranav V on winning the FIDE World Rapid Championship",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356385",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 6,
-      "col": 6,
-      "answer": "TOWN",
-      "clue": "Cape ___ will host the deciding Test (South Africa level Test series against England)",
-      "topic": "sports",
+      "row": 5,
+      "col": 2,
+      "answer": "FTAS",
+      "clue": "addressing non-tariff barriers in partner countries. ___ can improve the price competitiveness of (India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26)",
+      "topic": "current_affairs",
       "source": {
-        "title": "Boxing Day Test: South Africa roar back with 191-run thrashing of England to level series 1-1",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/boxing-day-test-south-africa-roar-back-with-191-run-thrashing-of-england-to-level-series-1-1/articleshow/137142248.cms",
+        "title": "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356391",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 4,
-      "answer": "IDOL",
-      "clue": "Indian ___ Legends Return",
+      "row": 8,
+      "col": 5,
+      "answer": "REEL",
+      "clue": "MoSPI Announces Winners of NHIS Vlog/___ Making Competition; 30 Participants to Receive Cash Awards",
       "topic": "entertainment",
       "source": {
-        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
-        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "CHINA",
-      "clue": "Target of tech curbs",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Equities end lower as AI worries, rising yields stir caution",
-        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+        "title": "MoSPI Announces Winners of NHIS Vlog/Reel Making Competition; 30 Participants to Receive Cash Awards",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2356369",
         "published_date": "2026-12-29"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "ASHISH"
+          "word": "1D",
+          "guess": "CASH"
         },
         {
-          "word": "3A",
-          "guess": "BAVUMA"
+          "word": "5D",
+          "guess": "CRORE"
         },
         {
-          "word": "6D",
-          "guess": "TOWN"
+          "word": "6A",
+          "guess": "FIDE"
         },
         {
           "word": "7A",
-          "guess": "IDOL"
+          "guess": "REEL"
         },
         {
           "word": "2D",
-          "guess": "ROOT"
+          "guess": "MODI"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "3D",
+          "guess": "FIDE"
         },
         {
-          "word": "5A",
-          "guess": ""
+          "word": "6D",
+          "guess": "FIDE"
         },
         {
-          "word": "8A",
+          "word": "4A",
           "guess": ""
         }
       ],
@@ -170,71 +170,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "ASHISH"
+          "word": "1D",
+          "guess": "CASH"
+        },
+        {
+          "word": "4A",
+          "guess": "EACH"
+        },
+        {
+          "word": "5D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "6A",
+          "guess": "FIDE"
         },
         {
           "word": "7A",
-          "guess": "IDOL"
-        },
-        {
-          "word": "3A",
-          "guess": "KAMBLE"
-        },
-        {
-          "word": "5A",
-          "guess": "BOTH"
+          "guess": "REEL"
         },
         {
           "word": "6D",
-          "guess": "BOTH"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 2
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "4D",
-          "guess": "ASHISH"
-        },
-        {
-          "word": "7A",
-          "guess": "IDOL"
-        },
-        {
-          "word": "5A",
-          "guess": "TECH"
-        },
-        {
-          "word": "1D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "8A",
-          "guess": "CHINA"
+          "guess": "FOUR"
         },
         {
           "word": "2D",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
+          "word": "3D",
           "guess": ""
         }
       ],
       "gave_up": false,
       "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CASH"
+        },
+        {
+          "word": "3D",
+          "guess": "FREE"
+        },
+        {
+          "word": "5D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "6A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "7A",
+          "guess": "REEL"
+        },
+        {
+          "word": "6D",
+          "guess": "FTAS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
     }
   ]
 }

@@ -11,14 +11,15 @@ from engine.player import PersonaSolver, play_puzzle
 from engine.policy import CreatorPolicy
 from engine.run import choose_dates, experiment
 from engine.validation import validate
+from engine.evidence import merge_bodies, load_body_map
 
 ROOT=Path(__file__).resolve().parents[1]
 
 class TestEngine(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data=json.loads((ROOT/"data/news.json").read_text())
-        cls.artifacts=experiment(cls.data,date(2026,12,31))
+        cls.data=merge_bodies(json.loads((ROOT/"data/news.json").read_text()), load_body_map(ROOT/"data/pib_bodies.json"))
+        cls.artifacts=experiment(cls.data,date(2026,12,31),require_full=True)
 
     def test_date_partition(self):
         train,final=choose_dates(self.data,date(2026,12,31))

@@ -32,6 +32,11 @@ def add(state, candidates, index, row, col, direction, require_cross=True):
     if index in state.used:
         return None
     answer = candidates[index].answer
+    # Avoid using near-duplicate singular/plural inflections as distinct answers.
+    def variant(value):
+        return value[:-1] if len(value)>4 and value.endswith("S") and not value.endswith("SS") else value
+    if any(variant(answer)==variant(candidates[i].answer) for i in state.used):
+        return None
     coords = footprint(answer, row, col, direction)
     extent=set(coords)|state.cells.keys()
     if max(r for r,c in extent)-min(r for r,c in extent)>=SIZE or max(c for r,c in extent)-min(c for r,c in extent)>=SIZE:
@@ -75,7 +80,13 @@ def score(state, candidates, policy):
     total_len=sum(len(candidates[p.index].answer) for p in state.placements)
     # Prefer short fill and available crossing surfaces while keeping topical diversity.
     free=sum(1 for (r,c),mask in state.masks.items() if mask!=3)
-    return 2.0*balance + 1.5*state.crosses + 1.1*stories - .035*area - .5*total_len + .08*free
+    accessible=sum(candidates[p.index].headline_accessible for p in state.placements)
+    accessible_balance=-abs(accessible-n*policy.headline_target/8)
+    # Repeated title-clozes make a puzzle mechanical; strongly discourage
+    # selecting more than two publicly visible answers from the same story.
+    headline_counts=Counter(candidates[p.index].url for p in state.placements if candidates[p.index].headline_accessible)
+    repetition=sum(max(0,count-2) for count in headline_counts.values())
+    return 2.0*balance + 2.6*accessible_balance - 2.8*repetition + 1.5*state.crosses + 1.1*stories - .035*area - .5*total_len + .08*free
 
 
 def search(candidates, policy, beam_width=48):

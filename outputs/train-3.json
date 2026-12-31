@@ -1,128 +1,128 @@
 {
   "puzzle_id": "train-3",
-  "news_date": "2026-12-25",
+  "news_date": "2026-12-24",
   "grid": [
-    "#####L#M#",
-    "####PUNE#",
-    "###C#N#T#",
-    "##SUHANA#",
-    "C##T#R###",
-    "H##T#####",
-    "ISHAN####",
-    "N##C#####",
-    "A##KING##"
+    "#C#######",
+    "#R#######",
+    "JURY#####",
+    "#D#######",
+    "WEST##B##",
+    "##A#NHRC#",
+    "#FILM#I##",
+    "##L#D#N##",
+    "####C#G##"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "LUNAR",
-      "clue": "Relating to Earth's natural satellite (China announces eight space missions for 2027)",
+      "col": 2,
+      "answer": "CRUDE",
+      "clue": "review covered record iron ore and ___ steel production, the commissioning of key",
       "topic": "current_affairs",
       "source": {
-        "title": "Morning Briefing: Dec. 25, 2026",
-        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
-        "published_date": "2026-12-25"
+        "title": "Indian Steel Industry’s Performance Soars in November 2026",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354775",
+        "published_date": "2026-12-24"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "META",
-      "clue": "Tech firm whose name formerly referred to Facebook's parent (China announces eight space missions for 2027)",
-      "topic": "current_affairs",
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JURY",
+      "clue": "The NHRC, India’s Full Commission ___ selects six award-winning films out of 328 entries found valid",
+      "topic": "entertainment",
       "source": {
-        "title": "Morning Briefing: Dec. 25, 2026",
-        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
-        "published_date": "2026-12-25"
+        "title": "The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354969",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
-      "col": 5,
-      "answer": "PUNE",
-      "clue": "Maharashtra city hosting the third match (Ishan Kishan and Arshdeep Singh headline cricket records)",
+      "row": 5,
+      "col": 1,
+      "answer": "WEST",
+      "clue": "Youth Services and Sports, Government of ___ Bengal, Dr. Indranil Khan, along with (… to the Fore,’ Says ___ Bengal CM Suvendu Adhikari …)",
       "topic": "sports",
       "source": {
-        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
-        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
-        "published_date": "2026-12-25"
+        "title": "‘A Major Effort to Bring Indian Heritage to the Fore,’ Says West Bengal CM Suvendu Adhikari at Inaugural World Girmitiya Games Launch in Kolkata",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354912&lang=1&reg=3",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "CUTTACK",
-      "clue": "City containing Barabati Stadium (Ishan Kishan and Arshdeep Singh headline cricket records)",
-      "topic": "sports",
+      "row": 5,
+      "col": 3,
+      "answer": "SAIL",
+      "clue": "review meeting with senior officials of ___ to take stock of the company (Indian Steel Industry’s Performance Soars in November 2026)",
+      "topic": "current_affairs",
       "source": {
-        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
-        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
-        "published_date": "2026-12-25"
+        "title": "Indian Steel Industry’s Performance Soars in November 2026",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354775",
+        "published_date": "2026-12-24"
       }
     },
     {
-      "id": "5A",
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BRING",
+      "clue": "the Games as an effort to ___ young Indian-origin people together. “The dream (‘A Major Effort to ___ Indian Heritage to the …)",
+      "topic": "sports",
+      "source": {
+        "title": "‘A Major Effort to Bring Indian Heritage to the Fore,’ Says West Bengal CM Suvendu Adhikari at Inaugural World Girmitiya Games Launch in Kolkata",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354912&lang=1&reg=3",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
       "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "SUHANA",
-      "clue": "Shah Rukh's daughter and co-star (DJ Frankie actor returns in Shah Rukh Khan's King)",
+      "row": 6,
+      "col": 5,
+      "answer": "NHRC",
+      "clue": "The ___, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
       "topic": "entertainment",
       "source": {
-        "title": "Remember DJ Frankie from 'Kal Ho Naa Ho'? He's back with Shah Rukh Khan in 'King' with Suhana Khan in scene",
-        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
-        "published_date": "2026-12-25"
+        "title": "The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354969",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 5,
-      "col": 1,
-      "answer": "CHINA",
-      "clue": "Nation whose space agency announced a lunar survey (___ announces eight space missions for 2027)",
+      "row": 6,
+      "col": 5,
+      "answer": "NMDC",
+      "clue": "Dec 2026 MoM Change ___ Iron Ore Baila Lump (Indian Steel Industry’s Performance Soars in November 2026)",
       "topic": "current_affairs",
       "source": {
-        "title": "Morning Briefing: Dec. 25, 2026",
-        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
-        "published_date": "2026-12-25"
+        "title": "Indian Steel Industry’s Performance Soars in November 2026",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354775",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 1,
-      "answer": "ISHAN",
-      "clue": "___'s first name",
-      "topic": "sports",
-      "source": {
-        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
-        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
-        "published_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 4,
-      "answer": "KING",
-      "clue": "Film whose title denotes a monarch (DJ Frankie actor returns in Shah Rukh Khan's ___)",
+      "col": 2,
+      "answer": "FILM",
+      "clue": "of Rs. 2 lakh. The Marathi ___, with English subtitles, depicts children’s innocence",
       "topic": "entertainment",
       "source": {
-        "title": "Remember DJ Frankie from 'Kal Ho Naa Ho'? He's back with Shah Rukh Khan in 'King' with Suhana Khan in scene",
-        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
-        "published_date": "2026-12-25"
+        "title": "The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2354969",
+        "published_date": "2026-12-24"
       }
     }
   ],
@@ -131,35 +131,31 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "CUTTACK"
-        },
-        {
-          "word": "8A",
-          "guess": "KING"
+          "word": "2A",
+          "guess": "JURY"
         },
         {
           "word": "3A",
-          "guess": "BEAT"
+          "guess": "WEST"
+        },
+        {
+          "word": "5D",
+          "guess": "BRING"
+        },
+        {
+          "word": "6A",
+          "guess": "NHRC"
+        },
+        {
+          "word": "4D",
+          "guess": "SHRI"
         },
         {
           "word": "6D",
-          "guess": "CHINA"
-        },
-        {
-          "word": "7A",
-          "guess": "ISHAN"
+          "guess": "NHRC"
         },
         {
           "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
           "guess": ""
         }
       ],
@@ -170,66 +166,27 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "SUHANA"
-        },
-        {
-          "word": "8A",
-          "guess": "KING"
-        },
-        {
-          "word": "6D",
-          "guess": "CHINA"
-        },
-        {
-          "word": "1D",
-          "guess": "ISHAN"
-        },
-        {
-          "word": "7A",
-          "guess": "ISHAN"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "word": "2A",
+          "guess": "JURY"
         },
         {
           "word": "3A",
-          "guess": ""
+          "guess": "WEST"
         },
         {
-          "word": "4D",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 4
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "8A",
-          "guess": "KING"
+          "word": "5D",
+          "guess": "BRING"
         },
         {
-          "word": "6D",
-          "guess": "CHINA"
-        },
-        {
-          "word": "1D",
-          "guess": "LUNAR"
-        },
-        {
-          "word": "2D",
-          "guess": "META"
+          "word": "6A",
+          "guess": "NHRC"
         },
         {
           "word": "7A",
-          "guess": "ISHAN"
+          "guess": "FILM"
         },
         {
-          "word": "3A",
+          "word": "1D",
           "guess": ""
         },
         {
@@ -237,12 +194,51 @@
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": false,
       "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CRUDE"
+        },
+        {
+          "word": "2A",
+          "guess": "JURY"
+        },
+        {
+          "word": "3A",
+          "guess": "WEST"
+        },
+        {
+          "word": "5D",
+          "guess": "BRING"
+        },
+        {
+          "word": "6A",
+          "guess": "NHRC"
+        },
+        {
+          "word": "6D",
+          "guess": "NMDC"
+        },
+        {
+          "word": "4D",
+          "guess": "SAIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
     }
   ]
 }

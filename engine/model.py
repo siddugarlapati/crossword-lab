@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 import re
 from collections import Counter
+from functools import cached_property
 
 SIZE = 9
 TOPICS = ("sports", "entertainment", "current_affairs", "other")
@@ -45,6 +46,46 @@ def mask_answer(text, answer):
 
 
 
+def headline_excerpt(headline,answer,max_words=9):
+    """Contiguous, source-exact excerpt around a masked answer, bounded for readability."""
+    masked=mask_answer(headline,answer)
+    parts=list(re.finditer(r"\S+",masked))
+    gaps=[i for i,p in enumerate(parts) if "___" in p.group()]
+    if len(parts)<=max_words or len(gaps)!=1:
+        return masked
+    start=max(0,min(gaps[0]-max_words//2,len(parts)-max_words))
+    end=start+max_words
+    return ("… " if start else "")+masked[parts[start].start():parts[end-1].end()]+(" …" if end<len(parts) else "")
+
+
+def repair_multiple_blanks(clue,answer,source):
+    """Select a factual contiguous excerpt that has exactly one missing word."""
+    has_url=lambda text: "://" in text or "www." in text.lower()
+    if clue.count("___")<=1 and not has_url(clue):
+        return clue
+    words=list(re.finditer(r"\S+",source))
+    options=[]
+    for pos,match in enumerate(words):
+        if answer.lower() not in tokens(match.group()):
+            continue
+        for offset in (4,3,5):
+            start=max(0,min(pos-offset,len(words)-9))
+            stop=min(len(words),start+9)
+            text=" ".join(m.group() for m in words[start:stop])
+            if has_url(text):
+                continue
+            masked=mask_answer(text,answer)
+            if masked.count("___")!=1:
+                continue
+            terms=key_terms(masked)
+            if len(terms)<3:
+                continue
+            # Reward informative anchor words, then earlier source occurrence.
+            numeric=sum(any(ch.isdigit() for ch in m.group()) for m in words[start:stop])
+            options.append((len(terms)-numeric*.5,-(pos-start-4)**2,-pos,masked))
+    return max(options)[-1] if options else ""
+
+
 @dataclass(frozen=True)
 class Candidate:
     answer: str
@@ -57,6 +98,11 @@ class Candidate:
     topic: str
     headline: str
     summary: str
+
+    @cached_property
+    def headline_accessible(self):
+        """A full-token mention, not an accidental cross-token substring."""
+        return self.answer.lower() in tokens(self.headline)
 
     @property
     def source(self):
@@ -78,7 +124,7 @@ def load_day(day):
         url = str(a["url"]).strip()
         if not title or not url.startswith(("https://", "http://")):
             raise ValueError("Missing article provenance")
-        headline = str(a.get("headline", title)).strip()
+        headline = title  # Publisher title is the only headline-level evidence.
         summary = str(a.get("body") or a.get("summary", "")).strip()
         if not headline:
             raise ValueError("Missing headline")
@@ -86,18 +132,60 @@ def load_day(day):
         for raw in a.get("candidates", []):
             answer = answer_form(raw.get("answer", ""))
             clue = mask_answer(str(raw.get("clue", "")), answer)
+            clue = repair_multiple_blanks(clue,answer,summary)
+            if answer.lower() in STOP or answer.lower() in {"full","last","same","rise","rises","brings"}:
+                continue
             if not (3 <= len(answer) <= SIZE) or not clue or answer in candidates:
                 continue
             # Candidate must be present in the actual evidence, not an unsupported puzzle noun.
             evidence = " ".join((headline, title, summary))
             if answer not in answer_form(evidence):
                 continue
+            headline_clue=repair_multiple_blanks(mask_answer(str(raw.get("headline_clue") or clue),answer),answer,headline) or clue
+            explanatory=repair_multiple_blanks(mask_answer(str(raw.get("explanatory_clue") or clue),answer),answer,summary) or clue
             candidates[answer] = Candidate(
-                answer, clue,
-                mask_answer(str(raw.get("headline_clue") or clue), answer),
-                mask_answer(str(raw.get("explanatory_clue") or clue), answer),
+                answer, clue, headline_clue, explanatory,
                 title, url, date, topic, headline, summary,
             )
+    # The creator can extract additional candidates directly from a news headline.
+    # This is source-backed rather than drawing from an unrelated dictionary.
+    # Limit to a small set of meaningful terms per story; suppress generic reporting verbs.
+    generic = set("announce announces announced lead leads headline headlines searches story stories latest update updates major plans plan prepares release returns sets record report reports hints global ahead amid following weekend year years beat beats beaten four five six seven eight nine ten eleven twelve thirteen fourteen fifteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion runs films film stories sporting sports news records morning briefing trending bulletin daily december january february march april june july august september october november google trends dominating searches search good better best bad worse worst online today tomorrow yesterday watch where leading reports prices advance booking movie movies actor actors romantic full last same rise rises brings".split())
+    for a in day["articles"]:
+        headline = str(a["title"]).strip()
+        title = str(a["title"]).strip()
+        body = str(a.get("body") or a.get("summary", "")).strip()
+        topic = a.get("topic", "other")
+        words = re.findall(r"[A-Za-z]+", headline)
+        ranks = sorted(enumerate(words), key=lambda pair: (not (pair[0]>0 and pair[1][:1].isupper()), -len(pair[1]), pair[0]))
+        count = 0
+        # Avoid turning a multiword proper name into several almost identical clues.
+        groups = {}
+        group = -1
+        last_cap = False
+        for pos, name in enumerate(words):
+            cap=name[:1].isupper()
+            if cap and not last_cap:
+                group+=1
+            if cap:
+                groups[pos]=group
+            last_cap=cap
+        picked_groups=set()
+        for pos, word in ranks:
+            answer = word.upper()
+            if (groups.get(pos) in picked_groups or not 4<=len(answer)<=SIZE or word.lower() in STOP|generic or answer in candidates
+                or answer.lower() not in tokens(headline)):
+                continue
+            clue = headline_excerpt(headline,answer)
+            if clue.count("___")!=1 or len(key_terms(clue))<2:
+                continue
+            candidates[answer] = Candidate(answer,clue,clue,clue,title,str(a["url"]).strip(),
+                                           date,topic,headline,body)
+            if pos in groups:
+                picked_groups.add(groups[pos])
+            count += 1
+            if count>=2:
+                break
     if len(candidates) < 8:
         raise ValueError(f"{date}: only {len(candidates)} eligible evidence-backed candidates")
     return list(candidates.values()), articles

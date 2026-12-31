@@ -7,3 +7,8 @@ __pycache__/
 node_modules/
 data/news_partial.json
 *.tmp
+
+# Local downloads (the explicitly licensed snapshot is data/pib_bodies.json)
+tools/pib_bodies_private.json
+tools/pib_manifest.json
+tools/pib_candidates.json

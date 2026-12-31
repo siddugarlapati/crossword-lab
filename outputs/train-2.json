@@ -1,128 +1,128 @@
 {
   "puzzle_id": "train-2",
-  "news_date": "2026-12-24",
+  "news_date": "2026-12-23",
   "grid": [
-    "#####K###",
-    "##V##I###",
-    "#JAPAN###",
-    "##R##G###",
-    "##M#S####",
-    "#DADA#I##",
-    "#U##N#Y##",
-    "#B##A#E##",
-    "#E#MEERA#"
+    "#######P#",
+    "BBMB#S#O#",
+    "O###CREW#",
+    "A##S#F#E#",
+    "R##INTER#",
+    "DEAN#I###",
+    "###G#####",
+    "###H#####",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "KING",
-      "clue": "Shah Rukh's four-letter film title (Ten Indian films release ahead of the Christmas weekend)",
-      "topic": "entertainment",
+      "col": 8,
+      "answer": "POWER",
+      "clue": "Kolkata, under the aegis of the ___ Sports Control Board (PSCB), Ministry of",
+      "topic": "sports",
       "source": {
-        "title": "December 24 Theatrical Releases: King, Dada and Athimanoharam Lead 10",
-        "url": "https://telugurise.com/en/december-24-theatrical-releases-king-dada",
-        "published_date": "2026-12-24"
+        "title": "DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 BBMB lifts championship title",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354154&lang=2&reg=48",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BBMB",
+      "clue": "DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 ___ lifts championship title",
+      "topic": "sports",
+      "source": {
+        "title": "DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 BBMB lifts championship title",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354154&lang=2&reg=48",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 2,
-      "col": 3,
-      "answer": "VARMA",
-      "clue": "Indian fielder Tilak's surname",
+      "col": 1,
+      "answer": "BOARD",
+      "clue": "lowering of the Power Sports Control ___ flag, followed by Shri Rajesh Pandey (DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 BBMB lifts championship title)",
       "topic": "sports",
       "source": {
-        "title": "IND vs SRI: India vs Sri Lanka, 2nd T20I, 24 Dec 2026",
-        "url": "https://www.bcci.tv/matches/237266/More",
-        "published_date": "2026-12-24"
+        "title": "DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 BBMB lifts championship title",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354154&lang=2&reg=48",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "JAPAN",
-      "clue": "Asian country with a new spending push",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Japan plans $235 billion five-year spending blitz to power growth",
-        "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4D",
+      "id": "3D",
       "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "SANAE",
-      "clue": "Takaichi's first name",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Japan plans $235 billion five-year spending blitz to power growth",
-        "url": "https://www.reuters.com/markets/asia/japan-plans-235-billion-five-year-spending-blitz-power-growth-2026-12-24/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "DADA",
-      "clue": "Nandamuri Balakrishna's new title",
+      "row": 2,
+      "col": 6,
+      "answer": "SRFTI",
+      "clue": "… Film and Television Institute (___), Kolkata, Fully Resumed on …",
       "topic": "entertainment",
       "source": {
-        "title": "December 24 Theatrical Releases: King, Dada and Athimanoharam Lead 10",
-        "url": "https://telugurise.com/en/december-24-theatrical-releases-king-dada",
-        "published_date": "2026-12-24"
+        "title": "Academic Activities at Satyajit Ray Film and Television Institute (SRFTI), Kolkata, Fully Resumed on 14 December 2026",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2353821",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "CREW",
+      "clue": "functional performance of the parachute-based ___ Module deceleration system. (India’s First Human Space Mission ‘Gaganyaan’ Scheduled for 2028: Dr. Jitendra Singh informs Loksabha)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s First Human Space Mission ‘Gaganyaan’ Scheduled for 2028: Dr. Jitendra Singh informs Loksabha",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2353829",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 6,
-      "col": 2,
-      "answer": "DUBE",
-      "clue": "Indian bowler Shivam's surname",
-      "topic": "sports",
+      "row": 4,
+      "col": 4,
+      "answer": "SINGH",
+      "clue": "Bharatiya Antariksh Station (BAS), Dr. Jitendra ___ said that the Baseline Design Review (… ‘Gaganyaan’ Scheduled for 2028: Dr. Jitendra ___ informs Loksabha)",
+      "topic": "current_affairs",
       "source": {
-        "title": "IND vs SRI: India vs Sri Lanka, 2nd T20I, 24 Dec 2026",
-        "url": "https://www.bcci.tv/matches/237266/More",
-        "published_date": "2026-12-24"
+        "title": "India’s First Human Space Mission ‘Gaganyaan’ Scheduled for 2028: Dr. Jitendra Singh informs Loksabha",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2353829",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 7,
-      "answer": "IYER",
-      "clue": "Shreyas ___ caught a batter off Dube (India beat Sri Lanka by 30 runs at Cuttack)",
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "INTER",
+      "clue": "DVC successfully concludes 30th ___-CPSU Volleyball Tournament 2026–27 BBMB …",
       "topic": "sports",
       "source": {
-        "title": "IND vs SRI: India vs Sri Lanka, 2nd T20I, 24 Dec 2026",
-        "url": "https://www.bcci.tv/matches/237266/More",
-        "published_date": "2026-12-24"
+        "title": "DVC successfully concludes 30th Inter-CPSU Volleyball Tournament 2026–27 BBMB lifts championship title",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354154&lang=2&reg=48",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 4,
-      "answer": "MEERA",
-      "clue": "Actress ___ Jasmine (Ten Indian films release ahead of the Christmas weekend)",
+      "row": 6,
+      "col": 1,
+      "answer": "DEAN",
+      "clue": "Based on the recommendations of the ___ Council and in consultation with the (Academic Activities at Satyajit Ray Film and Television Institute (SRFTI), Kolkata, Fully Resumed on 14 December 2026)",
       "topic": "entertainment",
       "source": {
-        "title": "December 24 Theatrical Releases: King, Dada and Athimanoharam Lead 10",
-        "url": "https://telugurise.com/en/december-24-theatrical-releases-king-dada",
-        "published_date": "2026-12-24"
+        "title": "Academic Activities at Satyajit Ray Film and Television Institute (SRFTI), Kolkata, Fully Resumed on 14 December 2026",
+        "url": "https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2353821",
+        "published_date": "2026-12-23"
       }
     }
   ],
@@ -131,106 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "IYER"
+          "word": "1D",
+          "guess": "POWER"
+        },
+        {
+          "word": "2A",
+          "guess": "BBMB"
+        },
+        {
+          "word": "3D",
+          "guess": "SRFTI"
         },
         {
           "word": "5D",
-          "guess": "DUBE"
+          "guess": "SINGH"
+        },
+        {
+          "word": "6A",
+          "guess": "INTER"
         },
         {
           "word": "2D",
-          "guess": "VARMA"
+          "guess": "BOARD"
         },
         {
-          "word": "3A",
-          "guess": "LANKA"
-        },
-        {
-          "word": "1D",
+          "word": "4A",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "MEERA"
+          "word": "2A",
+          "guess": "BBMB"
         },
         {
-          "word": "1D",
-          "guess": "KING"
-        },
-        {
-          "word": "3A",
-          "guess": "JAPAN"
-        },
-        {
-          "word": "2D",
-          "guess": "TAMIL"
-        },
-        {
-          "word": "6D",
-          "guess": "YEAR"
+          "word": "3D",
+          "guess": "SRFTI"
         },
         {
           "word": "5D",
-          "guess": "KING"
+          "guess": "SINGH"
         },
         {
-          "word": "4D",
+          "word": "6A",
+          "guess": "INTER"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAN"
+        },
+        {
+          "word": "2D",
+          "guess": "BASED"
+        },
+        {
+          "word": "1D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 3
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "FILMS"
+          "word": "2A",
+          "guess": "BBMB"
         },
         {
-          "word": "4D",
-          "guess": "SANAE"
+          "word": "3D",
+          "guess": "SRFTI"
+        },
+        {
+          "word": "5D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "6A",
+          "guess": "INTER"
+        },
+        {
+          "word": "4A",
+          "guess": "CREW"
+        },
+        {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "2D",
+          "guess": "BASED"
         },
         {
           "word": "1D",
           "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
-        },
-        {
-          "word": "7A",
-          "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 1
+      "gave_up": false,
+      "words_solved": 5
     }
   ]
 }

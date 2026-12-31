@@ -31,7 +31,15 @@ class PersonaSolver:
         if any(set(x)-{"headline","body"} for x in visible_articles):
             raise ValueError("Player received private article metadata")
         self.view=public_view
+        # Keep independent passages; no artificial match across an article boundary.
+        self.passages=[str(a[k]) for a in visible_articles for k in ("headline","body") if str(a[k]).strip()]
+        self.passage_tokens=[tokens(p) for p in self.passages]
         self.articles=[str(a["headline"])+" "+str(a["body"]) for a in visible_articles]
+        self.documents=[]
+        for doc in self.articles:
+            raw=re.findall(r"[A-Za-z]+",doc)
+            ls=[s.lower() for s in raw]
+            self.documents.append((raw,ls,[stem(s) for s in ls],Counter(ls)))
         self.doc_terms=[termset(t) for t in self.articles]
         self.df=Counter(term for ts in self.doc_terms for term in ts)
         self.board={}
@@ -44,7 +52,28 @@ class PersonaSolver:
             return Proposal("".join(constraints[i] for i in range(length)),100.0)
         clue=word["clue"]
         terms=termset(clue)
+        primary_terms=termset(re.sub(r"\s*\([^()]+\)\s*$","",clue)) or terms
         raw_clue_tokens=tokens(clue)
+        # Match a clearly presented fill-in-the-blank phrase against permitted text.
+        # No lookup against candidate metadata or answer key; all nonblank anchors must match.
+        # A single exact completion in the text is more reliable than bag-of-words similarity.
+        matches=set()
+        phrases=[clue]+re.findall(r"\(([^()]*)\)",clue)
+        for phrase in phrases:
+            pattern=re.findall(r"[A-Za-z]+|___",phrase.lower())
+            if pattern.count("___")!=1 or len(pattern)<3:
+                continue
+            gap=pattern.index("___")
+            for words in self.passage_tokens:
+                for start in range(len(words)-len(pattern)+1):
+                    part=words[start:start+len(pattern)]
+                    if any(w!=part[i] for i,w in enumerate(pattern) if i!=gap):
+                        continue
+                    guess=part[gap].upper()
+                    if len(guess)==length and not any(guess[i]!=v for i,v in constraints.items()):
+                        matches.add(guess)
+        if len(matches)==1:
+            return Proposal(next(iter(matches)),90.0)
         # Clue specificity, not target solve count, determines the ranking.
         rankings={}
         for j,doc in enumerate(self.articles):
@@ -52,11 +81,9 @@ class PersonaSolver:
             weighted_overlap=sum(1+log((1+len(self.articles))/(1+self.df[t])) for t in terms & doc_terms)
             if not weighted_overlap and not constraints:
                 continue
-            raw=re.findall(r"[A-Za-z]+",doc)
-            ls=[s.lower() for s in raw]
-            stems=[stem(s) for s in ls]
-            freq=Counter(ls)
-            key_pos=[k for k,s in enumerate(stems) if s in terms]
+            raw,ls,stems,freq=self.documents[j]
+            key_pos=[k for k,s in enumerate(stems) if s in primary_terms]
+            context_pos=[k for k,s in enumerate(stems) if s in terms-primary_terms]
             for pos,t in enumerate(raw):
                 low=t.lower(); guess=t.upper()
                 if len(t)!=length or low in STOP or low in raw_clue_tokens:
@@ -64,7 +91,8 @@ class PersonaSolver:
                 if any(guess[k]!=v for k,v in constraints.items()):
                     continue
                 # Named entities, neighboring shared terms, and repetition are independent lexical cues.
-                near=sum(1/(1+abs(pos-k)) for k in key_pos if abs(pos-k)<=8)
+                near=3.0*sum(1/(1+abs(pos-k)) for k in key_pos if abs(pos-k)<=8)
+                near+=0.20*sum(1/(1+abs(pos-k)) for k in context_pos if abs(pos-k)<=8)
                 salience=0.55 if t[:1].isupper() else 0
                 repeat=min(freq[low],3)*0.15
                 # Exact neighboring term for simple fill-in-blank clues.

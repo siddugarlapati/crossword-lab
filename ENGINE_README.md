@@ -10,7 +10,7 @@ python run.py --submission-date 2026-12-31
 python -m unittest discover -s tests -v
 ```
 
-This uses the eight recorded news dates Dec 23–30, 2026: the first five train the
+This uses the eight recorded news dates Dec 22, 23, 24, 26, 27, 28, 29 and 30, 2026: the first five train the
 creator chronologically; the last three are genuinely disjoint evaluation dates.
 The final date is the calendar day before the specified submission date. If
 submission moves later, add sourced candidates for the missing prior-day news,
@@ -27,12 +27,7 @@ dataset SHA-256 and seed.
 
 ## Design choices
 
-- **Input evidence:** dated source snapshots with title, URL, headline, factual
-  article summary and per-article word/clue candidates. No scraping at runtime,
-  no invented URLs or reconstructed article prose. Candidate extraction uses
-  human/AI-curated facts checked against the article text, deduplication and
-  answer normalization; it intentionally avoids a live generative model
-  hallucinating a daily source.
+- **Input evidence:** dated source snapshots with title, URL, headline, full official article body (stored separately), and per-article short source-grounded clue candidates. The offline snapshot is sourced from Press Information Bureau, Government of India, under its [reuse policy](https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=542&reg=22). The original article title is the headline, candidate extraction is deterministic and source-backed, and the body hash/date are checked before running. No model API or scraping is required at runtime. Optional retrieval and attribution: [data/SOURCE_LICENSE.md](data/SOURCE_LICENSE.md).
 - **Crossword creation:** translation-invariant constrained beam search over
   partial layouts, using shared letters only. It enforces same-letter crossings,
   no extra unintended runs or touching parallel words, a bounded 9×9 box,
@@ -43,9 +38,7 @@ dataset SHA-256 and seed.
   or contextual clue without answer leakage.
 - **Player:** each persona gets a new solver instance with only masked grid,
   clue, length and coordinates, not the solution or the word's source/topic
-  label. It receives article headlines and the supplied body (where available)
-  only for that persona's topic; on the bundled corpus the body surrogate is
-  a condensed factual summary, not the publisher's full article. The lexical
+  label. It receives the exact publisher headlines and full body only for their own topic. Default strict mode refuses to treat summaries as complete bodies. The lexical
   retrieval algorithm ranks candidate tokens by IDF overlap, neighborhood,
   proper noun salience, fill-in-the-blank patterns, and known crossing letters.
   Correctness feedback alone reveals letters, wrong guesses reveal none.
@@ -53,8 +46,7 @@ dataset SHA-256 and seed.
   guesses happen after giving up.
 - **Creator learner:** after each actual play round, the creator's bounded
   proportional controller adjusts clue-context probabilities using average
-  score error and per-topic observed success rates; selection weights adapt
-  to the corresponding persona's difficulty. There are no hard-coded round
+  score error and per-topic observed success rates; selection weights adapt to the corresponding persona's difficulty. An additional bounded quota adjusts the target number of entries recoverable from the headlines visible to every persona. There are no hard-coded round
   recipes, per-round hand edits, future-date feedback or target-score spoofing.
   Each policy snapshot and exact reason/change is preserved. Both policy
   and player remain unchanged for all three final dates. Once the final
@@ -76,15 +68,8 @@ rather than assuming progress from easier later dates. A measured improvement
 does not imply every persona hits the target: report both band distance and
 target coverage. The player is a constrained lexical proxy and lacks human
 world knowledge, inference, partial recall, re-reading and human puzzle
-strategies; also, the bundled article summaries are not complete article
-bodies. Adding authorized full bodies is supported via optional `body`.
-The supervised corpus is curated, not a live news-fact extraction benchmark.
+strategies; the government release corpus is narrower than commercial news and the clue bank relies on short masked excerpts rather than sophisticated semantic riddles. Full text is available for all own-topic articles in the run. Entertainment classification includes adjacent arts and media news. The corpus is curated, not a live news-fact extraction benchmark.
 A newsroom-scale system would add authorized feed ingestion, evidence review,
 semantic retrieval and a human evaluation panel before claiming generalization.
 
-A preflight integration pass exposed awkward partial-token redactions and repetitive
-clue prefixes. Before the final run, the generic presentation layer was adjusted to
-mask whole lexical tokens and append context only if at least two new terms are
-provided. No player scores, target-specific heuristics, or per-date settings were
-changed to improve the benchmark. The dates stay held out from creator learning, but
-this is an internal development benchmark, not an external blinded human trial.
+Development refined generic word/phrase handling and clue quality using five training dates only; the PIB corpus and final code were fixed before revised held-out execution. The Dec28–30 dates were used in the earlier summary-only version, so the revised evaluation is not an entirely blind human benchmark; however, the revised creator receives no future-date feedback, and each final persona play uses only its dated evidence.
