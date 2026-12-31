@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##I#PRAGG",
+    "##N###J##",
+    "##FOREIGN",
+    "##L###T#I",
+    "PRAKASH#F",
+    "##T#####T",
+    "##I#VIJAY",
+    "##O######",
+    "#ENGLAND#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "INFLATION",
+      "clue": "General rise in goods and services prices (India's stocks are expected to start the New Year slowly)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian stocks set for muted start to New Year as earnings take focus",
+        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "PRAGG",
+      "clue": "Short form of ___'s name (South Africa win, Everton hold Man City and Carlsen loses at chess)",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "AJITH",
+      "clue": "Tamil star ___ Kumar (___ Kumar's documentary trailer explores car racing)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "FOREIGN",
+      "clue": "Investors from outside India (India's stocks are expected to start the New Year slowly)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian stocks set for muted start to New Year as earnings take focus",
+        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "NIFTY",
+      "clue": "Index operated by NSE, beginning with N (India's stocks are expected to start the New Year slowly)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian stocks set for muted start to New Year as earnings take focus",
+        "url": "https://www.reuters.com/world/india/indian-stocks-set-muted-start-new-year-earnings-take-focus-2026-12-30/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PRAKASH",
+      "clue": "GV ___ Kumar composed music (Ajith Kumar's documentary trailer explores car racing)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "VIJAY",
+      "clue": "Filmmaker directing Ajith's documentary (Ajith Kumar's documentary trailer explores car racing)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gladiators trailer: Ajith Kumar's documentary is on his passion for racing",
+        "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/30/gladiators-trailer-ajith-kumars-documentary-takes-a-deep-dive-into-his-passion-for-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ENGLAND",
+      "clue": "Team that won the opening Test (South Africa win, Everton hold Man City and Carlsen loses at chess)",
+      "topic": "sports",
+      "source": {
+        "title": "December 30 Sports Bulletin 2026: South Africa Bounce Back Against England, Man City Held by Everton, Pragg Stuns Carlsen",
+        "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "AJITH"
+        },
+        {
+          "word": "1D",
+          "guess": "DICKINSON"
+        },
+        {
+          "word": "4A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "5D",
+          "guess": "PRAGG"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PRAKASH"
+        },
+        {
+          "word": "3D",
+          "guess": "AJITH"
+        },
+        {
+          "word": "7A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "4A",
+          "guess": "SHALINI"
+        },
+        {
+          "word": "5D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2A",
+          "guess": "START"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AJITH"
+        },
+        {
+          "word": "4A",
+          "guess": "FOREIGN"
+        },
+        {
+          "word": "5D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "1D",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "7A",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "2A",
+          "guess": "AWAIT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

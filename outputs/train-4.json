@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "####Q####",
+    "###PUNJAB",
+    "####A###I",
+    "#DOWNEY#T",
+    "##D#T###C",
+    "JAIPUR##O",
+    "##S#M#O#I",
+    "##H###I#N",
+    "#MARVEL##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "QUANTUM",
+      "clue": "___ computing poses possible risks to cryptographic systems (Bitcoin rallies; Bank of India pauses some digital operations)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 26, 2026",
+        "url": "https://m.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PUNJAB",
+      "clue": "Northern state playing Odisha for the title (Shreyanka Patil sets cricket record and hockey finalists emerge)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 26 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-26-december-2026/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BITCOIN",
+      "clue": "Largest cryptocurrency rebounding after a sell-off (___ rallies; Bank of India pauses some digital operations)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 26, 2026",
+        "url": "https://m.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "DOWNEY",
+      "clue": "Robert ___ Jr posted hints about the film (Robert ___ Jr hints at Spider-Man actors in Avengers Secret Wars)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Downey Jr hints at Tom Holland, Andrew Garfield's appearance in Avengers Secret Wars",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-secret-wars-robert-downey-jr-hints-tom-holland-andrew-garfield-spider-man-11021665/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "ODISHA",
+      "clue": "Eastern state advancing alongside Punjab (Shreyanka Patil sets cricket record and hockey finalists emerge)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 26 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-26-december-2026/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "JAIPUR",
+      "clue": "Rajasthan capital hosting the match (Shreyanka Patil sets cricket record and hockey finalists emerge)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 26 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-26-december-2026/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 7,
+      "answer": "OIL",
+      "clue": "Crude petroleum as a traded commodity (Bitcoin rallies; Bank of India pauses some digital operations)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 26, 2026",
+        "url": "https://m.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MARVEL",
+      "clue": "Comic-book studio associated with the Avengers (Robert Downey Jr hints at Spider-Man actors in Avengers Secret Wars)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Downey Jr hints at Tom Holland, Andrew Garfield's appearance in Avengers Secret Wars",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-secret-wars-robert-downey-jr-hints-tom-holland-andrew-garfield-spider-man-11021665/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "5D",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "2A",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "6A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAIPUR"
+        },
+        {
+          "word": "7D",
+          "guess": "SRI"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "3D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "8A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOWNEY"
+        },
+        {
+          "word": "1D",
+          "guess": "QUANTUM"
+        },
+        {
+          "word": "3D",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "7D",
+          "guess": "OIL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

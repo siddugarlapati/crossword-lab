@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###CHIP##",
+    "###U#####",
+    "#P#B#KING",
+    "SUHANA###",
+    "#N###U###",
+    "#E#OIL###",
+    "####Y####",
+    "####E####",
+    "####R####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "CHIP",
+      "clue": "Semiconductor used in computation (Global stocks fall and dollar gains amid Cuba tensions)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CUBA",
+      "clue": "Caribbean country just south of Florida (Global stocks fall and dollar gains amid ___ tensions)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "Maharashtra city hosting ITF W35 (India's T20I victory, Punjab hockey triumph and other sporting results)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 28 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Action film named for a monarch (___ faces the upcoming Jumanji box-office contest)",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race",
+        "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "KAUL",
+      "clue": "Kshitij Naveed ___ won by a shot (India's T20I victory, Punjab hockey triumph and other sporting results)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 28 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's daughter, in the film (King faces the upcoming Jumanji box-office contest)",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK vs Hollywood Box Office: King's ₹300 cr haul to clash with Jumanji 3 in year-end race",
+        "url": "https://www.financialexpress.com/life/entertainment-shah-rukh-khan-vs-hollywood-box-office-kings-rs-300-cr-haul-to-clash-with-jumanji-3-in-year-end-race-4420744/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "OIL",
+      "clue": "Crude petroleum traded by the barrel (Global stocks fall and dollar gains amid Cuba tensions)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+        "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Shreyas ___ scored a half-century (India's T20I victory, Punjab hockey triumph and other sporting results)",
+      "topic": "sports",
+      "source": {
+        "title": "Trending Sports News – 28 December 2026",
+        "url": "https://saachibaat.com/sports/trending-sports-news-28-december-2026/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KAUL"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "3A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4A",
+          "guess": "SAHAJA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "3A",
+          "guess": "KING"
+        },
+        {
+          "word": "4A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "2D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "1A",
+          "guess": "CHIP"
+        },
+        {
+          "word": "5A",
+          "guess": "OIL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

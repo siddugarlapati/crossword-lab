@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta name="description" content="A local, auditable news-crossword experiment with a feedback-driven creator and fixed player personas.">
+  <title>Crossword Lab — News in eight clues</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to crossword</a>
+  <header class="masthead">
+    <div class="brand"><div class="mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div><div><div class="brand-name">Crossword Lab<span>.</span></div><div class="subbrand">An adaptive news engine</div></div></div>
+    <div class="header-meta"><span class="status-dot"></span> Local experiment <span class="header-divider"></span> 9 × 9 / 8 words</div>
+  </header>
+  <main id="workspace">
+    <section class="hero">
+      <div>
+        <p class="eyebrow"><span></span> NEWS CROSSWORD / EXPERIMENT 01</p>
+        <h1>News in <em>eight clues.</em></h1>
+        <p class="intro">Play a daily crossword, then look behind the scenes at how three fixed player personas help the creator refine its next puzzle.</p>
+      </div>
+      <div class="fact-card"><span class="eyebrow">TARGET DIFFICULTY</span><p>5–6 <small>/ 8</small></p><div class="fact-bar" aria-hidden="true"><span></span></div><span>Correct answers per persona</span></div>
+    </section>
+    <div class="toolbar">
+      <div class="date-control"><label for="puzzle-select">Held-out puzzle</label><select id="puzzle-select" disabled><option>Loading results…</option></select></div>
+      <div class="tabs" aria-label="Workspace view"><button id="play-tab" type="button" aria-controls="play-panel" aria-pressed="true">Play puzzle</button><button id="analysis-tab" type="button" aria-controls="analysis-panel" aria-pressed="false">Agent insights</button></div>
+    </div>
+    <div id="load-status" role="status" class="load-status">Loading generated puzzle artifacts…</div>
+    <section id="play-panel" class="layout" aria-label="Play puzzle" hidden>
+      <article class="panel board-panel">
+        <header class="panel-head"><div><span class="eyebrow">THE GRID</span><h2 id="puzzle-heading">Daily puzzle</h2></div><span class="badge" id="grid-badge">9 × 9</span></header>
+        <div class="board-wrap"><div id="crossword-grid" class="grid" role="group" aria-label="Crossword grid"></div></div>
+        <div class="progress-head"><span>Filled cells</span><strong id="progress-label">0 / 0</strong></div><div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+        <div class="controls"><button type="button" id="check" class="primary">Check puzzle</button><button type="button" id="reset">Reset</button><button type="button" id="reveal" aria-pressed="false">Reveal answers</button></div>
+        <p class="hint">Type a letter to move forward. Arrow keys navigate. Enter switches direction at a crossing.</p>
+        <p id="play-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </article>
+      <aside class="panel clues-panel"><header class="panel-head"><div><span class="eyebrow">THE CLUES</span><h2>Across &amp; down</h2></div><span id="clue-count" class="badge">8 clues</span></header><div id="active-clue" class="active-clue" aria-live="polite"><span>Choose a clue to begin</span></div><div id="clues" class="clues"></div><details class="provenance"><summary>News sources <span>May contain spoilers</span></summary><div id="sources"></div></details></aside>
+    </section>
+    <section id="analysis-panel" hidden aria-label="Agent insights">
+      <div class="analysis-intro"><div><span class="eyebrow">EVALUATION / HELD OUT</span><h2>How the players performed</h2><p>All personas saw this same puzzle. These scores come directly from recorded attempts; they are not estimates.</p></div><span class="badge">Target: 5–6 / 8</span></div>
+      <div id="persona-cards" class="persona-cards"></div>
+      <article class="panel training-panel"><header class="panel-head"><div><span class="eyebrow">TRAINING / FIVE ROUNDS</span><h2>The improvement loop</h2></div><span class="badge">Actual run log</span></header><p id="training-note" class="muted">Waiting for the run log…</p><div id="training-chart"></div><div id="training-table"></div></article>
+      <article class="panel traces-panel"><header class="panel-head"><div><span class="eyebrow">TRACE EXPLORER / SPOILERS</span><h2>Player attempts</h2></div><label class="screen-reader-only" for="trace-select">Persona</label><select id="trace-select"><option value="sports_fan">Sports fan</option><option value="entertainment_fan">Entertainment fan</option><option value="current_affairs_fan">Current affairs fan</option></select></header><p class="muted">Inspect a persona’s guesses in order. Empty guesses count as misses.</p><div id="trace-content"></div></article>
+    </section>
+  </main>
+  <footer><div>Crossword Lab <span>·</span> Local assignment demo</div><div>Original browser implementation • No external services</div></footer>
+</body>
+</html>

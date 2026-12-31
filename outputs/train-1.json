@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#########",
+    "####TAMIL",
+    "#####N##A",
+    "#CHINA##N",
+    "#H###N##K",
+    "KING#D##A",
+    "#P#O#####",
+    "#SHARMA##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "TAMIL",
+      "clue": "Language named between Hindi and Telugu in the release list (Shah Rukh Khan's King prepares for cinema release)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Release Date: Shah Rukh Khan Film’s Cast, Ticket Prices and Advance Booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "ANAND",
+      "clue": "Film director Siddharth ___ (Shah Rukh Khan's King prepares for cinema release)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Release Date: Shah Rukh Khan Film’s Cast, Ticket Prices and Advance Booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "LANKA",
+      "clue": "Sri ___",
+      "topic": "sports",
+      "source": {
+        "title": "Google Trends: Why are Abhishek Sharma and Goa vs Mohun Bagan dominating search in India",
+        "url": "https://www.financialexpress.com/sports/google-trends-why-are-abhishek-sharma-and-goa-vs-mohun-bagan-dominating-search-in-india/4417488/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CHINA",
+      "clue": "Asian country in AI export news",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Bid: The good, the bad and the AI",
+        "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-23/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "CHIPS",
+      "clue": "AI hardware restricted under the bill",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Bid: The good, the bad and the AI",
+        "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-23/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan's film",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Release Date: Shah Rukh Khan Film’s Cast, Ticket Prices and Advance Booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "GOA",
+      "clue": "Club matched against Mohun Bagan",
+      "topic": "sports",
+      "source": {
+        "title": "Google Trends: Why are Abhishek Sharma and Goa vs Mohun Bagan dominating search in India",
+        "url": "https://www.financialexpress.com/sports/google-trends-why-are-abhishek-sharma-and-goa-vs-mohun-bagan-dominating-search-in-india/4417488/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SHARMA",
+      "clue": "Indian opener Abhishek's surname (Abhishek ___ and Goa versus Mohun Bagan lead sports searches)",
+      "topic": "sports",
+      "source": {
+        "title": "Google Trends: Why are Abhishek Sharma and Goa vs Mohun Bagan dominating search in India",
+        "url": "https://www.financialexpress.com/sports/google-trends-why-are-abhishek-sharma-and-goa-vs-mohun-bagan-dominating-search-in-india/4417488/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "3D",
+          "guess": "LANKA"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "2D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "4A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

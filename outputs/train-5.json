@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#SUDAN###",
+    "#H####S##",
+    "#A####T#R",
+    "#F#TELUGU",
+    "NANI##B#K",
+    "#L#L##B#M",
+    "#IRAN###I",
+    "###K####N",
+    "########I"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SUDAN",
+      "clue": "African state named in the cease-hostilities call (Global roundup: Finland, ___, Iran and Israeli politics)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 27, 2026",
+        "url": "https://aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SHAFALI",
+      "clue": "India women's cricket star ___ Verma (Tilak Varma, ___ Verma and Richa Ghosh lead sporting stories)",
+      "topic": "sports",
+      "source": {
+        "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History",
+        "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "STUBB",
+      "clue": "Alexander ___ heads Finland (Global roundup: Finland, Sudan, Iran and Israeli politics)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 27, 2026",
+        "url": "https://aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "RUKMINI",
+      "clue": "Name following Alias in the movie title (Nithiin's Alias ___ to stream online)",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Alias Rukmini' OTT: When and where to watch Nithiin's romantic drama online",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/alias-rukmini-ott-when-and-where-to-watch-nithiins-romantic-drama-online/articleshow/137076275.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "TELUGU",
+      "clue": "Language spoken in Telangana and Andhra Pradesh (Nithiin's Alias Rukmini to stream online)",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Alias Rukmini' OTT: When and where to watch Nithiin's romantic drama online",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/alias-rukmini-ott-when-and-where-to-watch-nithiins-romantic-drama-online/articleshow/137076275.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "TILAK",
+      "clue": "Indian men's batter ___ Varma (___ Varma, Shafali Verma and Richa Ghosh lead sporting stories)",
+      "topic": "sports",
+      "source": {
+        "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History",
+        "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "NANI",
+      "clue": "Producer's first name",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Alias Rukmini' OTT: When and where to watch Nithiin's romantic drama online",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/alias-rukmini-ott-when-and-where-to-watch-nithiins-romantic-drama-online/articleshow/137076275.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "IRAN",
+      "clue": "Nation with nuclear-policy remarks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 27, 2026",
+        "url": "https://aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SUDAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1A",
+          "guess": "SUDAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "4A",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKMINI"
+        },
+        {
+          "word": "5A",
+          "guess": "NANI"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1A",
+          "guess": "SUDAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "2D",
+          "guess": "STUBB"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

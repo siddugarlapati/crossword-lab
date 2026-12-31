@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#####L#M#",
+    "####PUNE#",
+    "###C#N#T#",
+    "##SUHANA#",
+    "C##T#R###",
+    "H##T#####",
+    "ISHAN####",
+    "N##C#####",
+    "A##KING##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LUNAR",
+      "clue": "Relating to Earth's natural satellite (China announces eight space missions for 2027)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 25, 2026",
+        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "META",
+      "clue": "Tech firm whose name formerly referred to Facebook's parent (China announces eight space missions for 2027)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 25, 2026",
+        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "PUNE",
+      "clue": "Maharashtra city hosting the third match (Ishan Kishan and Arshdeep Singh headline cricket records)",
+      "topic": "sports",
+      "source": {
+        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
+        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CUTTACK",
+      "clue": "City containing Barabati Stadium (Ishan Kishan and Arshdeep Singh headline cricket records)",
+      "topic": "sports",
+      "source": {
+        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
+        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SUHANA",
+      "clue": "Shah Rukh's daughter and co-star (DJ Frankie actor returns in Shah Rukh Khan's King)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Remember DJ Frankie from 'Kal Ho Naa Ho'? He's back with Shah Rukh Khan in 'King' with Suhana Khan in scene",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "CHINA",
+      "clue": "Nation whose space agency announced a lunar survey (___ announces eight space missions for 2027)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Morning Briefing: Dec. 25, 2026",
+        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ISHAN",
+      "clue": "___'s first name",
+      "topic": "sports",
+      "source": {
+        "title": "December 25 Sports Bulletin: Ishan Kishan Creates History, Arshdeep Singh Sets T20I Record, Sachin Yadav Makes Comeback",
+        "url": "https://www.mykhel.com/more-sports/december-25-sports-bulletin-ishan-kishan-creates-history-arshdeep-singh-sets-t20i-record-sachin-yadav-463019.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KING",
+      "clue": "Film whose title denotes a monarch (DJ Frankie actor returns in Shah Rukh Khan's ___)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Remember DJ Frankie from 'Kal Ho Naa Ho'? He's back with Shah Rukh Khan in 'King' with Suhana Khan in scene",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CUTTACK"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "3A",
+          "guess": "BEAT"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1D",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1D",
+          "guess": "LUNAR"
+        },
+        {
+          "word": "2D",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
